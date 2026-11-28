@@ -1,1 +1,1 @@
-{"id":"mn1795865698","ops":[{"do":"adsync","what":"migration_names"}]}
+{"id":"pa1795889931","ops":[{"do":"selftest"},{"do":"health","warm":1},{"do":"log","name":"yf_news_log","n":40},{"do":"news","latest":1},{"do":"partner","n":5},{"do":"stuck"},{"do":"log","kind":"review","n":20}]}
