@@ -1,1 +1,1 @@
-{"id":"ac41795908827","ops":[{"do":"sysinfo"},{"do":"agentcard","mid":5971,"force":1}]}
+{"id":"lp1795908992","ops":[{"do":"probe","path":"/a/5971/rent/","find":"这份数据由"},{"do":"probe","path":"/a/5971/area/","find":"这份数据由"},{"do":"probe","path":"/a/5971/","find":"奥斯卡郑"}]}
