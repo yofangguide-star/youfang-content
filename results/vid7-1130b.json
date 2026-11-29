@@ -1,0 +1,13 @@
+{
+    "ok": true,
+    "id": "vid7-1130b",
+    "hash": "91102c26",
+    "log": [
+        "snap card-rent.png HTTP 200 113524 字节 → GitHub 201",
+        "snap card-ocr.png HTTP 200 98263 字节 → GitHub 201",
+        "snap card-consents.png HTTP 200 126156 字节 → GitHub 201",
+        "snap card-migration.png HTTP 200 117065 字节 → GitHub 201",
+        "snap sold-zh.png HTTP 200 88696 字节 → GitHub 201",
+        "snap sold-en.png HTTP 200 85645 字节 → GitHub 201"
+    ]
+}
