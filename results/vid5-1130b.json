@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "vid5-1130b",
+    "hash": "f8243aa6",
+    "log": [
+        "fb_meet start ok",
+        "snap meetlive.html HTTP 200 56954 字节 → GitHub 201",
+        "fb_meet cancel ok"
+    ]
+}
