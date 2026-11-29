@@ -1,9 +1,1 @@
-{"id":"patrol-1130-b","ops":[
-{"do":"news","show":5930},
-{"do":"news","show":5954},
-{"do":"news","show":5957},
-{"do":"leads"},
-{"do":"reports"},
-{"do":"inbox"},
-{"do":"review"}
-]}
+{"id":"rename-demo-1130","ops":[{"do":"rename","id":5971,"title":"Tidewell Property Team","slug":"tidewell-property-team"}]}
