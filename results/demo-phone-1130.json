@@ -1,0 +1,16 @@
+{
+    "ok": true,
+    "id": "demo-phone-1130",
+    "hash": "0fd1913f",
+    "log": [
+        "meta 5971 yf_phone = 0219282882",
+        "meta 5971 yf_wechat = （空）",
+        "meta 5971 yf_email_pub = （空）",
+        "meta 5971 yf_address = （空）",
+        "meta 5971 yf_website = （空）",
+        "meta 5971 yf_phone 已写入",
+        "snap rep01.pdf HTTP 200 819671 字节 → GitHub 200",
+        "snap p01-rep.html HTTP 200 42804 字节 → GitHub 200",
+        "snap profile.html HTTP 200 61423 字节 → GitHub 200"
+    ]
+}
