@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "enq-1130a",
+    "hash": "3e4fff18",
+    "log": [
+        "fb_demo 22 properties, 7 team members, 626 sign-ins, 251 feedback forms, 4 meetings",
+        "snap p08-enq.html HTTP 200 42490 字节 → GitHub 201",
+        "snap p08-mail2.html HTTP 200 43812 字节 → GitHub 201"
+    ]
+}
