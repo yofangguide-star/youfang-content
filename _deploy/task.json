@@ -1,1 +1,20 @@
-{"id":"dw-note-1129","ops":[{"do":"meta","id":4962,"set":{"_yf_notes":"2026-11-18 早期录入，来源未记录，商家没有官网，无法核对。2026-11-29 Oscar 确认：最早入驻的商家之一，本人认识，从回收站恢复，保留为待认领，不要再清掉。"}}]}
+{"id":"patrol-1130-a","ops":[
+{"do":"selftest"},
+{"do":"health","warm":1},
+{"do":"log","name":"yf_news_log","n":40},
+{"do":"news","latest":1},
+{"do":"news","ls":1},
+{"do":"partner","n":5},
+{"do":"stuck"},
+{"do":"log","kind":"review","n":20},
+{"do":"creq"},
+{"do":"efdata"},
+{"do":"news","drafts":1},
+{"do":"probe","path":"/","find":["有方","今日要闻"]},
+{"do":"probe","path":"/news/","find":["新闻"]},
+{"do":"probe","path":"/go/","find":["活动"]},
+{"do":"probe","path":"/road/","find":["路况"]},
+{"do":"probe","path":"/guide/","find":["指南"]},
+{"do":"probe","path":"/merchants/","find":["商家"]},
+{"do":"probe","path":"/events/","find":["活动"]}
+]}
