@@ -1,0 +1,16 @@
+{
+    "ok": true,
+    "id": "snap-1130e",
+    "hash": "215b0769",
+    "log": [
+        "snap board.html HTTP 200 56272 字节 → GitHub 200",
+        "snap p01.html HTTP 200 46355 字节 → GitHub 200",
+        "snap p01-fb.html HTTP 200 68452 字节 → GitHub 200",
+        "snap p01-rep.html HTTP 200 42804 字节 → GitHub 200",
+        "snap p01-mail.html HTTP 200 43531 字节 → GitHub 200",
+        "snap p08-rep.html HTTP 200 42846 字节 → GitHub 200",
+        "snap meet.html HTTP 200 41659 字节 → GitHub 200",
+        "snap meet4.html HTTP 200 53055 字节 → GitHub 200",
+        "snap profile.html HTTP 200 62258 字节 → GitHub 200"
+    ]
+}
