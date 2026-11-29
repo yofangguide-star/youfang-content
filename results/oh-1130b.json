@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "oh-1130b",
+    "hash": "d5b39353",
+    "log": [
+        "fb_demo 22 properties, 7 team members, 603 sign-ins, 226 feedback forms, 4 meetings",
+        "snap p01-open.html HTTP 200 302232 字节 → GitHub 201",
+        "snap si-ended.html HTTP 200 2171 字节 → GitHub 201",
+        "snap si-none.html HTTP 200 617 字节 → GitHub 201",
+        "snap p08-rep3.html HTTP 200 55324 字节 → GitHub 200"
+    ]
+}
