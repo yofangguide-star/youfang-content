@@ -1,1 +1,1 @@
-{"id":"dw-restore-1129","ops":[{"do":"status","ids":[4962],"status":"publish"},{"do":"meta","id":4962,"body":1,"get":["_yf_unclaimed","yf_wechat","yf_wxqr","yf_xhsqr","_thumbnail_id","yf_logo_id","_yf_notes"]},{"do":"probe","path":"/?p=4962"}]}
+{"id":"dw-note-1129","ops":[{"do":"meta","id":4962,"set":{"_yf_notes":"2026-11-18 早期录入，来源未记录，商家没有官网，无法核对。2026-11-29 Oscar 确认：最早入驻的商家之一，本人认识，从回收站恢复，保留为待认领，不要再清掉。"}}]}
