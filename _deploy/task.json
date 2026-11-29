@@ -1,1 +1,1 @@
-{"id":"vid5-1130b","ops":[{"do":"fb_meet","mid":5971,"act":"start","notes":{"demo01":"Two buyers ready to offer. Auction brought forward? James to talk to vendors Tue.","demo08":"47 days. Price feedback says high. Ask vendors to review to $879k."}},{"do":"snap","as":"owner","pages":[{"name":"meetlive.html","path":"/fb/?v=meeting"}]},{"do":"fb_meet","mid":5971,"act":"cancel"}]}
+{"id":"vid7-1130a","ops":[{"do":"agentcard","mid":5971,"dry":1},{"do":"sold_seed","mid":5971,"list":1}]}
