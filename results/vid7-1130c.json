@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "vid7-1130c",
+    "hash": "6b44c104",
+    "log": [
+        "snap p15.html HTTP 200 46616 字节 → GitHub 201",
+        "snap a5971.html HTTP 503 1169 字节 → GitHub 201"
+    ]
+}
