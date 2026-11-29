@@ -1,1 +1,1 @@
-{"id":"vid7-1130d","ops":[{"do":"snap","as":"owner","pages":[{"name":"rentag.html","path":"/rental-prices/?city=christchurch&ag=5971"}]}]}
+{"id":"clean-1130a","ops":[{"do":"rename","id":5971,"title":"Tidewell Property Team","content":"<p>我们是基督城的一支房产团队，中英文服务，专注 Halswell、Wigram、Riccarton 一带。买房卖房、估价，都可以先找我们聊聊。</p>"},{"do":"sold_seed","mid":5971,"clear":1},{"do":"sold_seed","mid":5971,"list":1}]}
