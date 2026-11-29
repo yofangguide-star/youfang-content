@@ -1,1 +1,1 @@
-{"id":"dw-pmeta-1129","ops":[{"do":"pmeta","id":4962}]}
+{"id":"dw-restore-1129","ops":[{"do":"status","ids":[4962],"status":"publish"},{"do":"meta","id":4962,"body":1,"get":["_yf_unclaimed","yf_wechat","yf_wxqr","yf_xhsqr","_thumbnail_id","yf_logo_id","_yf_notes"]},{"do":"probe","path":"/?p=4962"}]}
