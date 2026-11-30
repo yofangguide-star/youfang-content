@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "stg1-1130",
+    "hash": "229814a9",
+    "log": [
+        "stgcheck \/：HTTP 401 | X-Robots-Tag:noindex, nofollow | 跳到: | 标题：401 Authorization Required | 开头：401 Authorization Required 401 Authorization Required nginx",
+        "stgcheck \/robots.txt：HTTP 401 | X-Robots-Tag:noindex, nofollow | 跳到: | 标题：401 Authorization Required | 开头：401 Authorization Required 401 Authorization Required nginx"
+    ]
+}
