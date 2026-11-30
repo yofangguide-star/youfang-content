@@ -1,0 +1,11 @@
+{
+    "ok": true,
+    "id": "lt1-1130",
+    "hash": "812bef16",
+    "log": [
+        "locktest 1 不带链接看首页：HTTP 503 标题「有方 · 即将上线」",
+        "locktest 2 打开解锁链接：HTTP 302 跳到 \/｜记住设备的 cookie：有",
+        "locktest 3 带 cookie 再看首页：HTTP 200 标题「有方｜新西兰华人生活信息 – 总能帮上忙」",
+        "locktest 4 带 cookie 看商家黄页：HTTP 200 标题「商家 - 有方」"
+    ]
+}
