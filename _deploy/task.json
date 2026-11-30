@@ -1,1 +1,1 @@
-{"id":"wxtest-1201","ops":[{"do":"wxdraft","check":1},{"do":"wxdraft","src":"stock3.json","keys":["launch"]}]}
+{"id":"wxg4-1201","ops":[{"do":"wxdraft","src":"stock2.json","keys":["guide4"]}]}
