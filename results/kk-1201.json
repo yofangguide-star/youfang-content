@@ -1,0 +1,16 @@
+{
+    "ok": true,
+    "id": "kk-1201",
+    "hash": "2a76a78f",
+    "log": [
+        "merch 导入 merchants.csv：8 行结果",
+        "  导入完成：0 家。",
+        "  跳过（电话一样，已有 #5799）：Buddhist Compassion Relief Tzu Chi Foundation (NZ) 慈济基金会新西兰分会",
+        "  跳过（电话一样，已有 #5800）：New Zealand Guangdong Association 新西兰广东同乡会",
+        "  跳过（电话一样，已有 #5801）：Chengzhen Temple",
+        "  跳过（电话一样，已有 #5802）：Sheng Yuan Buddhist Charitable Trust",
+        "  跳过（店名一样，已有 #5803）：Tian Yue Temple Charitable Trust",
+        "  跳过（电话一样，已有 #5804）：The Temple of Meng Leng Trust",
+        "  跳过（电话一样，已有 #5805）：Chanting Wheel Culture Exchange and Buddhist Charitable Organization"
+    ]
+}
