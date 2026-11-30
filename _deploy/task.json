@@ -1,1 +1,1 @@
-{"id":"wx-1130b","ops":[{"do":"snap","as":"owner","pages":[{"name":"guide.html","path":"/guide/"}]}]}
+{"id":"wx-1130c","ops":[{"do":"snap","as":"owner","pages":[{"name":"news1.html","path":"/news/"},{"name":"news2.html","path":"/news/page/2/"},{"name":"news3.html","path":"/news/page/3/"}]}]}
