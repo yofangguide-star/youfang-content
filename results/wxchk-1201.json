@@ -1,0 +1,8 @@
+{
+    "ok": true,
+    "id": "wxchk-1201",
+    "hash": "3fddfad2",
+    "log": [
+        "wxdraft 连接失败：还没填 AppID 和 AppSecret（有方设置 → 公众号接口）"
+    ]
+}
