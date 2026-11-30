@@ -1,1 +1,1 @@
-{"id":"stgchk-1130","ops":[{"do":"probe","path":"/","find":["有方"]}]}
+{"id":"bkdry-1130","ops":[{"do":"backup","dry":1}]}
