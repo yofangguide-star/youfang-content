@@ -1,1 +1,1 @@
-{"id":"stg-hello-1130","ops":[{"do":"sysinfo"}]}
+{"id":"wxchk-1201","ops":[{"do":"wxdraft","check":1}]}
