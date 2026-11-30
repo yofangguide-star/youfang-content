@@ -1,1 +1,1 @@
-{"id":"stg1-1130","ops":[{"do":"stgcheck"}]}
+{"id":"lt1-1130","ops":[{"do":"locktest"}]}
