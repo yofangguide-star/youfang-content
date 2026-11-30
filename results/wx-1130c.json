@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "wx-1130c",
+    "hash": "5b13d32d",
+    "log": [
+        "snap news1.html HTTP 200 47629 字节 → GitHub 201",
+        "snap news2.html HTTP 200 48645 字节 → GitHub 201",
+        "snap news3.html HTTP 200 48719 字节 → GitHub 201"
+    ]
+}
