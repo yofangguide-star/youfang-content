@@ -1,1 +1,1 @@
-{"id":"taichi3","ops":[{"do":"pmeta","s":"Taichi"},{"do":"meta","id":6020,"body":1,"get":["_yf_claim_requests","_yf_review","_yf_ai_review","_yf_auto_ok","_yf_reviewed"]}]}
+{"id":"rv1","ops":[{"do":"review"},{"do":"meta","id":6020,"get":["_yf_ai_verdict","_yf_ai_reason"]}]}
