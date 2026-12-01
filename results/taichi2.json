@@ -1,0 +1,23 @@
+{
+    "ok": true,
+    "id": "taichi2",
+    "hash": "2c191b29",
+    "log": [
+        "pmeta #5194 [publish] city_merchant Team Mark Wang (Harcourts Gold)",
+        "  yf_rank = 2",
+        "  yf_summary = 提供坎特伯雷地区房产买卖、投资及免费估价服务",
+        "  yf_phone = +64 3 662 9222",
+        "  yf_address = Shop 12\/544 Memorial Avenue, Spitfire Square, Christchurch",
+        "  yf_website = https:\/\/chchproperties.co.nz\/",
+        "  _yf_email = mark.wang@harcourts.co.nz",
+        "  _yf_type = merchant",
+        "  _yf_unclaimed = 1",
+        "  _yf_source_url = https:\/\/chchproperties.co.nz\/",
+        "  _yf_import_notes = 隶属Harcourts Gold（Spitfire Square Real Estate Ltd）；网站称提供中英文服务；为代理团队，非独立公司",
+        "  yf_en = {\"hash\":\"de979e82555140bfcd86ec1ef642e2f3\",\"time\":\"2026-11-09 23:24:02\",\"data\":{\"name\":\"Team Mark Wang (Harcourts Gold)\",\"summary\":\"Offers property sales, investment and free appraisal services in the",
+        "  _yf_fp_phone = 036629222",
+        "  _yf_fp_name = teammarkwangharcourtsgold",
+        "  _yf_fp_addr = 544memorial",
+        "  _yf_fp_done = 1"
+    ]
+}
