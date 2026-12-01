@@ -1,1 +1,1 @@
-{"id":"wxdel-1242","ops":[{"do":"wxdraft","del":["dGeuzmnxPZ0cqB1kjRMEromCCNMY5Dx_PLoTCpc2ebqdUpLILat12mSuEO_JNc0U","dGeuzmnxPZ0cqB1kjRMErqS5EQSpZQ2J4LpatylZU7PKqoDcmUiPiPSvTRi3eSE2","dGeuzmnxPZ0cqB1kjRMErhYJWIOUy3G0NPemD_Y0UqEQ4dPJ79ZUIhAXoHooe37m"]},{"do":"wxdraft","list":1}]}
+{"id":"wxmenu-get","ops":[{"do":"wxdraft","menu":"get"}]}
