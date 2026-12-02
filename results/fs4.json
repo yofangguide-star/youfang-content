@@ -1,0 +1,15 @@
+{
+    "ok": true,
+    "id": "fs4",
+    "hash": "4e5ab5fa",
+    "log": [
+        "formsim yf_submit：跳转回 \/submit\/？rk=Myxxl6wBZTrI9GAM&err=填了优惠券，请再填一个有效期（最长 3 个月）。到期前我们会发邮件提醒你续。",
+        "formsim yf_submit：跳转回 \/submit\/？rk=SIllos1jy7pBmeCd&err=优惠券有效期最长 3 个月，请改到 2027-03-05 之前。到期前我们会发邮件提醒你续。",
+        "formsim yf_submit：跳转回 \/submit\/？rk=JOcHzJLYLS1YCCss&err=请选择：司机有没有载客驾照（P endorsement）",
+        "formsim yf_submit：跳转回 \/merchants\/madam-kwongs-restaurant\/？yf_preview=1&t=Ww4l8DqLZfnpVDG9A92XXXtaEIzmWzQH",
+        "meta 5226 yf_pendorse = （空）",
+        "meta 5226 yf_coupon = （空）",
+        "meta 5226 yf_coupon_until = （空）",
+        "meta 5226 yf_cred_kind = （空）"
+    ]
+}
