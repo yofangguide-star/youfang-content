@@ -1,1 +1,1 @@
-{"id":"nw2","ops":[{"do":"pmeta","s":"讲座｜关于海外租车"},{"do":"pmeta","s":"海外租车"}]}
+{"id":"nw3","ops":[{"do":"pmeta","s":"海外租车","type":"yf_news"},{"do":"cprows"}]}
