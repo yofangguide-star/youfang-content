@@ -1,1 +1,1 @@
-{"id":"pm5226","ops":[{"do":"pmeta","id":5226}]}
+{"id":"pm5226b","ops":[{"do":"meta","id":5226,"get":["yf_cred_kind","yf_cred","yf_summary","yf_address"]},{"do":"pmeta","s":"机场接送"}]}
