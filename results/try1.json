@@ -1,0 +1,8 @@
+{
+    "ok": true,
+    "id": "try1",
+    "hash": "b8a7db2c",
+    "log": [
+        "probe \/?yf_try=1：身份游客 | HTTP 401 | 长度172 | 标题「401 Authorization Required」 | X-Robots-Tag:noindex, nofollow | 商家中心×0 | 试用台×0"
+    ]
+}
