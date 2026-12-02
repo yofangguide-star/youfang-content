@@ -1,1 +1,1 @@
-{"id":"sma1","ops":[{"do":"mailact","id":6020,"act":"down"},{"do":"mailact","id":6020,"send":"pass","why":"测试：邮件按钮"}]}
+{"id":"sma2","ops":[{"do":"pmeta","s":"餐厅"}]}
