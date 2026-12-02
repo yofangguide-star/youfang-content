@@ -1,1 +1,1 @@
-{"id":"pt1796213006","ops":[{"do":"pagetitle","slug":"merchant","title":"我的有方"},{"do":"probe","path":"/merchant/"}]}
+{"id":"pe1796213132","ops":[{"do":"probe","path":"/wp-content/themes/youfang-theme/assets/app.css","find":[".yf-field[hidden]"]},{"do":"probe","path":"/claim/","find":["yf-pe\" hidden","data-pe=\"1\""]}]}
