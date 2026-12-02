@@ -1,1 +1,1 @@
-{"id":"sma3","ops":[{"do":"pmeta","s":"a"}]}
+{"id":"sma4","ops":[{"do":"mailact","id":5805,"act":"publish"},{"do":"mailact","id":5805,"send":"hold","why":"（测试邮件，不用点）机器拿不准的样子"}]}
