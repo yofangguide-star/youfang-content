@@ -1,1 +1,1 @@
-{"id":"richfull2-4930","ops":[{"do":"richscan","id":4930,"n":30000}]}
+{"id":"sma1","ops":[{"do":"mailact","id":6020,"act":"down"},{"do":"mailact","id":6020,"send":"pass","why":"测试：邮件按钮"}]}
