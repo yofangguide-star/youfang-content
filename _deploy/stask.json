@@ -1,1 +1,1 @@
-{"id":"fs5","ops":[{"do":"meta","id":5226,"get":["_yf_draft"]}]}
+{"id":"cp1","ops":[{"do":"formsim","action":"yf_draft","post":{"id":5226,"do":"publish"},"tokens":{"t":5226}},{"do":"meta","id":5226,"get":["yf_pendorse","yf_coupon","yf_coupon_until"]},{"do":"cprows"}]}
