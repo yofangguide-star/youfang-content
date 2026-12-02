@@ -1,1 +1,1 @@
-{"id":"mactlive2","ops":[{"do":"mailact","id":6020,"act":"publish"}]}
+{"id":"mactlive3","ops":[{"do":"mailact","id":6020,"send":"pass","why":"（上线测试：点「看页面」应该能看到太极楼的真页面；不用点下架）"}]}
