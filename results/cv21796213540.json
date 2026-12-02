@@ -1,0 +1,31 @@
+{
+    "ok": true,
+    "id": "cv21796213540",
+    "hash": "a5147a1f",
+    "log": [
+        "probe \/submit\/?type=merchant&id=5201&t=WNcgmwPvaqz8xMeCxvxG5wsYCF3qbMez：身份游客 | HTTP 401 | 长度172 | 标题「401 Authorization Required」 | X-Robots-Tag:noindex, nofollow | id=\"yf-cv\"×0 | 添加封面×0 | 相册×0 | yf-have\">[{×0",
+        "pmeta #5201 [publish] city_merchant Focus Chinese Dining 椒点",
+        "  yf_rank = 103",
+        "  yf_summary = 主打川菜等正宗中餐",
+        "  yf_phone = 021 289 9608",
+        "  yf_address = Addington Mall, 300 Lincoln Road, Christchurch",
+        "  yf_area = Addington",
+        "  yf_website = https:\/\/focusdining.co.nz\/",
+        "  yf_hours = 周二休息；午餐 11:00-14:30，晚餐 17:00-21:30",
+        "  _yf_type = merchant",
+        "  _yf_source_url = https:\/\/focusdining.co.nz\/",
+        "  _yf_import_notes = ",
+        "  yf_stat_click_website_202611 = 1",
+        "  yf_en = {\"hash\":\"91ea768a5c1fe659bc14bdeca547609e\",\"time\":\"2026-11-09 23:23:51\",\"data\":{\"name\":\"Focus Chinese Dining\",\"summary\":\"Specialising in authentic Chinese cuisine, including Sichuan dishes.\",\"content\"",
+        "  _yf_fp_phone = 0212899608",
+        "  _yf_fp_name = focuschinesedining椒点",
+        "  _yf_fp_addr = 300lincoln",
+        "  _yf_fp_done = 1",
+        "  _yf_trial_given = 2026-12-02",
+        "  yf_member_until = 2027-03-02",
+        "  _yf_trial_until = 2027-03-02",
+        "  _yf_spin_given = 2026-12-02",
+        "  _yf_spins = 1",
+        "  _yf_email = yofangguide@gmail.com"
+    ]
+}
