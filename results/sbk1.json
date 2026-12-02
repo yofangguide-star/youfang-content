@@ -1,0 +1,29 @@
+{
+    "ok": true,
+    "id": "sbk1",
+    "hash": "1d00f48a",
+    "log": [
+        "  候选 #5226 Madam Kwong&#8217;s Restaurant https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/merchants\/madam-kwongs-restaurant\/",
+        "  候选 #5229 China Wok Restaurant 乡约小馆 https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/merchants\/china-wok-restaurant-%e4%b9%a1%e7%ba%a6%e5%b0%8f%e9%a6%86\/",
+        "  候选 #5233 Sun Ning Takeaways Chinese Restaurant https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/merchants\/sun-ning-takeaways-chinese-restaurant\/",
+        "  候选 #5212 Daphne&#8217;s Restaurant https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/merchants\/daphnes-restaurant\/",
+        "  候选 #5202 Little Spicy Chinese Restaurant https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/merchants\/little-spicy-chinese-restaurant\/",
+        "pmeta #5226 [publish] city_merchant Madam Kwong&#8217;s Restaurant",
+        "  preview: \/merchants\/madam-kwongs-restaurant\/?yf_preview=1&t=Ww4l8DqLZfnpVDG9A92XXXtaEIzmWzQH",
+        "  yf_rank = 2",
+        "  yf_summary = 提供粤式点心、粥、炒面及烧鸭等中式菜肴",
+        "  yf_phone = +64 3 348 3638",
+        "  yf_address = 3\/155 Blenheim Road, Riccarton, Christchurch 8041",
+        "  yf_area = Riccarton",
+        "  yf_website = http:\/\/madamkwong.nz\/",
+        "  _yf_type = merchant",
+        "  _yf_unclaimed = 1",
+        "  _yf_source_url = https:\/\/wanderlog.com\/place\/details\/1420917\/madam-kwong",
+        "  _yf_import_notes = Wanderlog（谷歌数据）未显示停业，Uber Eats有在线店铺；ChristchurchNZ PDF门牌写作2\/155；营业时间表述不清，暂不填",
+        "  yf_en = {\"hash\":\"4821495bbdb757b59047eec4d7ba724d\",\"time\":\"2026-11-09 21:24:24\",\"data\":{\"name\":\"Madam Kwong's Restaurant\",\"summary\":\"Serving Cantonese-style dim sum, congee, fried noodles and roast duck, amon",
+        "  _yf_fp_phone = 033483638",
+        "  _yf_fp_name = madamkwong8217srestaurant",
+        "  _yf_fp_addr = 155blenheim",
+        "  _yf_fp_done = 1"
+    ]
+}
