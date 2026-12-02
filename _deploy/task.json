@@ -1,1 +1,1 @@
-{"id":"cvl31796214854","ops":[{"do":"probe","path":"/submit/?type=merchant","find":["添加封面","yf-cv-grid"]}]}
+{"id":"patrol1203a","ops":[{"do":"selftest"},{"do":"health","warm":1},{"do":"log","name":"yf_news_log","n":40},{"do":"news","latest":1},{"do":"partner","n":5},{"do":"stuck"},{"do":"log","kind":"review","n":20}]}
