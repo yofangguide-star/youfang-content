@@ -1,1 +1,1 @@
-{"id":"sdemo2","ops":[{"do":"demoshop","id":5226}]}
+{"id":"try1","ops":[{"do":"probe","path":"/?yf_try=1","find":["商家中心","试用台"],"show":"各行业试用店","shown":1}]}
