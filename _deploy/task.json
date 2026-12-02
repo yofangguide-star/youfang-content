@@ -1,1 +1,1 @@
-{"id":"mactlive1","ops":[{"do":"mailact","id":6020,"send":"pass","why":"（这是上线测试，按钮能正常用；不用点下架）"}]}
+{"id":"mactlive2","ops":[{"do":"mailact","id":6020,"act":"publish"}]}
