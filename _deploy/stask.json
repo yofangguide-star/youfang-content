@@ -1,1 +1,1 @@
-{"id":"cv21796213540","ops":[{"do":"probe","path":"/submit/?type=merchant&id=5201&t=WNcgmwPvaqz8xMeCxvxG5wsYCF3qbMez","find":["id=\"yf-cv\"","添加封面","相册","yf-have\">[{"]},{"do":"pmeta","id":5201,"keys":["_thumbnail_id","yf_gallery"]}]}
+{"id":"mm1796213692","ops":[{"do":"menumerge","dry":1}]}
