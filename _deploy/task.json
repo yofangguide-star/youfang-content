@@ -1,1 +1,1 @@
-{"id":"img1","ops":[{"do":"imginfo","id":6020},{"do":"imginfo","all":1},{"do":"pmeta","id":6020,"preview":1}]}
+{"id":"bk2","ops":[{"do":"meta","id":6020,"get":["_yf_feats"]}]}
