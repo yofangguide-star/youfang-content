@@ -1,0 +1,30 @@
+{
+    "ok": true,
+    "id": "nw8",
+    "hash": "9b7fb3a7",
+    "log": [
+        "pmeta #5968 [trash] yf_event 关于海外租车需要注意的事项",
+        "  yf_evkind = 讲座",
+        "  yf_organizer = JOY Car Rental",
+        "  yf_valid_until = 2026-11-30",
+        "  yf_time = 10:30–12:30",
+        "  yf_time2 = ",
+        "  yf_venue = City Town Hall",
+        "  yf_fee = ",
+        "  yf_capacity = ",
+        "  yf_questions = ",
+        "  yf_phone = +64 22 187 8599",
+        "  _yf_type = event",
+        "  _yf_email = rental@joycarrental.co.nz",
+        "  _yf_shop = 4851",
+        "  yf_gallery = []",
+        "  _yf_ai_verdict = pass",
+        "  _yf_ai_reason = 商家发布的新西兰租车讲座活动，内容与当地生活服务相关，无违规内容，联系方式齐全。",
+        "  _yf_fingerprint = 3e6a213e495547b1214be1d5e9bae371",
+        "  yf_expires = 2026-11-30",
+        "  _yf_talk_news = 5969",
+        "  _wp_trash_meta_status = publish",
+        "  _wp_trash_meta_time = 1796037308",
+        "  _wp_desired_post_slug = %e5%85%b3%e4%ba%8e%e6%b5%b7%e5%a4%96%e7%a7%9f%e8%bd%a6%e9%9c%80%e8%a6%81%e6%b3%a8%e6%84%8f%e7%9a%84%e4%ba%8b%e9%a1%b9"
+    ]
+}
