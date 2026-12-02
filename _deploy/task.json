@@ -1,1 +1,1 @@
-{"id":"rv1","ops":[{"do":"review"},{"do":"meta","id":6020,"get":["_yf_ai_verdict","_yf_ai_reason"]}]}
+{"id":"mactlive1","ops":[{"do":"mailact","id":6020,"send":"pass","why":"（这是上线测试，按钮能正常用；不用点下架）"}]}
