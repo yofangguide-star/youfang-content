@@ -1,1 +1,1 @@
-{"id":"jb21796383095","ops":[{"do":"probe","path":"/?post_type=yf_job&orderby=date","find":["yf-reveal","查看电话","联系："]}]}
+{"id":"jb31796383157","ops":[{"do":"posts","type":"yf_job","n":5}]}
