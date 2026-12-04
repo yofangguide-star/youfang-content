@@ -1,0 +1,26 @@
+{
+    "ok": true,
+    "id": "js21796383751",
+    "hash": "41ed0209",
+    "log": [
+        "pmeta #6073 [publish] yf_job 租车运营",
+        "  yf_company = JOY Car Rental",
+        "  yf_jobcat = 其他",
+        "  yf_area = Burnside",
+        "  yf_jobtype = 全职",
+        "  yf_pay = 25-35",
+        "  yf_hours = 至少30小时",
+        "  yf_visa = 需有工作权利",
+        "  yf_english = 能和客人正常交流",
+        "  yf_phone = +64 22 187 8599",
+        "  yf_cvmail = info@joycarrental.co.nz",
+        "  _yf_type = job",
+        "  _yf_email = rental@joycarrental.co.nz",
+        "  _yf_shop = 4851",
+        "  _yf_ai_verdict = pass",
+        "  _yf_ai_reason = 招聘岗位为租车运营，职责描述真实具体；签证要求为“需有工作权利”，英语要求为能与客人正常交流，均属岗位能力和资格要求，没有按性别、年龄、国籍、婚育等身份筛人；内容与新西兰本地生活服务相关，无违规项。",
+        "  _yf_fingerprint = 2b7649194d1a498c15f2bf4ef5df11c0",
+        "  yf_expires = 2027-01-04",
+        "  yf_stat_click_phone_202612 = 1"
+    ]
+}
