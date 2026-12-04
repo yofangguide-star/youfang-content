@@ -1,1 +1,1 @@
-{"id":"rv1796383480","ops":[{"do":"probe","path":"/jobs/%e7%a7%9f%e8%bd%a6%e8%bf%90%e8%90%a5/","find":["yf-tel-txt","class=\"yf-rv\""]}]}
+{"id":"jb51796383632","ops":[{"do":"probe","path":"/jobs/%e7%a7%9f%e8%bd%a6%e8%bf%90%e8%90%a5/","find":["查看电话","投简历"]},{"do":"probe","path":"/submit/?type=job","find":["接收简历的邮箱","可能接到推销电话"]}]}
