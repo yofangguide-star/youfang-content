@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "jb51796383632",
+    "hash": "97680895",
+    "log": [
+        "probe \/jobs\/%e7%a7%9f%e8%bd%a6%e8%bf%90%e8%90%a5\/：身份游客 | HTTP 200 | 长度51371 | 标题「租车运营 - 有方」 | X-Robots-Tag:noindex, nofollow | 查看电话×1 | 投简历×1",
+        "probe \/submit\/?type=job：身份游客 | HTTP 200 | 长度43224 | 标题「发布信息 - 有方」 | X-Robots-Tag:noindex, nofollow | 接收简历的邮箱×0 | 可能接到推销电话×0"
+    ]
+}
