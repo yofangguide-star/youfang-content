@@ -1,1 +1,1 @@
-{"id": "patrolb1796494790", "ops": [{"do": "recheck", "id": 5642}, {"do": "review", "show": 5642}, {"do": "news", "ls": 1}]}
+{"id": "patrolc1796495178", "ops": [{"do": "peek", "url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/refunding-a-bond/refunding-a-pet-bond/", "grep": "pet bond", "ctx": 350}, {"do": "peek", "url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/", "grep": "refund", "ctx": 350}]}
