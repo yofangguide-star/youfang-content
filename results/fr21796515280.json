@@ -1,0 +1,22 @@
+{
+    "ok": true,
+    "id": "fr21796515280",
+    "hash": "4f4c6f48",
+    "log": [
+        "probe \/free\/%e9%b1%bc%e9%92%a9-%e6%94%b6%e7%ba%b3\/：身份游客 | HTTP 200 | 长度50468 | 标题「鱼钩\/收纳 - 有方」 | X-Robots-Tag:noindex, nofollow | JOY×0 | 热心群众×0 | 有方商家×0",
+        "pmeta #6076 [publish] yf_free 鱼钩\/收纳",
+        "  yf_price = ",
+        "  yf_condition = 全新",
+        "  yf_area = Burnside",
+        "  yf_pickup = 自取",
+        "  yf_phone = 微信378505253",
+        "  _yf_type = free",
+        "  _yf_email = oscar.zdh@gmail.com",
+        "  _thumbnail_id = 6077",
+        "  yf_gallery = []",
+        "  _yf_ai_verdict = pass",
+        "  _yf_ai_reason = 二手钓具闲置，图片与文字基本对应，有微信联系方式和地区，无违法或平台水印问题。",
+        "  _yf_fingerprint = 30bfdd0537dcaa1d734a95f02d49ced7",
+        "  yf_expires = 2027-01-05"
+    ]
+}
