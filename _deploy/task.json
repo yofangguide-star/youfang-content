@@ -1,1 +1,1 @@
-{"id":"cb21796552471","ops":[{"do":"wxdraft","items":[{"src":"issue-20261208.json","key":"news"},{"src":"stock1.json","key":"howto2"}]},{"do":"wxdraft","items":[{"src":"stock2.json","key":"guide4"},{"src":"weekend-20261211.json","key":"weekend"}]}]}
+{"id":"cd21796552564","ops":[{"do":"wxdraft","del":["dGeuzmnxPZ0cqB1kjRMErqVh25bCNozAiWtg3OBqbMoeFKbe9QviivSS3r2xqkKU","dGeuzmnxPZ0cqB1kjRMErjs-b84JyY6WblMggLY1tw_O_rOk3WAA_MXfHII1NBnE"]},{"do":"wxdraft","list":1}]}
