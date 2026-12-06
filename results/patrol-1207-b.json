@@ -1,0 +1,14 @@
+{
+    "ok": true,
+    "id": "patrol-1207-b",
+    "hash": "35a8df39",
+    "log": [
+        "probe \/：身份游客 | HTTP 200 | 长度65386 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | 即将上线×0 | noindex×0",
+        "probe \/robots.txt：身份游客 | HTTP 200 | 长度159 | 标题「」 | Disallow: \/\n×0 | Sitemap×2",
+        "probe \/sitemap.xml：身份游客 | HTTP 200 | 长度2340 | 标题「」 | X-Robots-Tag:noindex, follow | <loc>×13",
+        "probe \/rental-prices\/：身份游客 | HTTP 200 | 长度66546 | 标题「各城市房租行情 - 有方」 | Fatal error×0",
+        "probe \/partner\/：身份游客 | HTTP 200 | 长度45179 | 标题「商务合作 - 有方」 | Fatal error×0",
+        "show #6078 [publish] 奥克兰 St Lukes Road 商场停车楼车辆撞墙，司机身亡 | 摘要：警方通报，奥克兰 St Lukes Road 一商场停车楼内有车辆撞墙，司机当场死亡，无其他人受伤。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/fatal-crash-st-lukes-road-mount-albert | 正文：新西兰警方（New Zealand Police）通报，奥克兰一处商场的停车楼内发生车辆撞墙事故，一名男子死亡。事件经过时间：通报发布当天上午约9:45，警方和急救人员接到报告。地点：St Lukes Road 上的一家商场，车辆在停车楼内撞到墙壁。伤亡：驾车男子经医疗救治后仍不幸身亡，在现场去世。没有其他人受伤。后续警方表示，这名男子的死亡预计将转交验尸官（Coroner）处理。警方通报中没有提到事故原因，也没有提到死者的身份。更多信息可查看新西兰警方官网或 NZ Police 手机应用上的这份通报。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "show #6075 [publish] 奥克兰Ōtara发生伤人事件，3人受伤1人危重 | 摘要：警方通报，Ōtara的Wroughton Crescent于凌晨发生街头斗殴，3人有疑似刺伤，其中1人伤势危重。警方正在调查，呼吁知情者提供线索。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/police-making-enquiries-after-incident-%C5%8Dtara | 正文：新西兰警方（New Zealand Police）通报，奥克兰Ōtara一起事件造成3人受伤，其中1人伤势危重。警方正在调查。事件经过通报发布当天凌晨约12:20，紧急服务部门接到报告，称Wroughton Crescent街头有人闹事、打斗，随即赶往现场。警方到场后，发现一男一女身上的伤情与刺伤相符，两人被送往医院。不久后，第三名伤者自行到医院就诊，伤情类似。警方认为这名伤者与前两人来自同一住址。警方通报称，3人中有1人伤势危重。目前调查情况警方表示，警员仍留在现场附近，调查仍在进行。通报中没有提到有人被捕或被起诉，也没有说明事件起因。如何提供线索知情者可拨打105联系警方，并提供案件编号 261206\/0046。也可以匿名联系Crime Stoppers，电话 0800 555 111。以上内容来自警方通报，后续进展请以警方最新通知为准。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。"
+    ]
+}
