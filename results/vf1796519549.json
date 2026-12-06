@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "vf1796519549",
+    "hash": "421f5da1",
+    "log": [
+        "probe \/merchant\/?do=verify&e=dGVzdEBleGFtcGxlLmNvbQ：身份游客 | HTTP 200 | 长度43169 | 标题「我的有方 - 有方」 | X-Robots-Tag:noindex, nofollow | 输入验证码×1 | 认领：你的店×0 | 入驻：3 分钟×0 | 三十多万×0",
+        "probe \/merchant\/：身份游客 | HTTP 200 | 长度45758 | 标题「我的有方 - 有方」 | X-Robots-Tag:noindex, nofollow | 登录 \/ 注册×1 | 认领：你的店×1"
+    ]
+}
