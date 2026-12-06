@@ -1,1 +1,1 @@
-{"id":"wx1796536047","ops":[{"do":"wxdraft","list":1}]}
+{"id":"wxu1796536208","ops":[{"do":"wxdraft","src":"stock1.json","keys":["howto2"],"media_id":"dGeuzmnxPZ0cqB1kjRMErkfaNs3xNKth0Fm2xONq0IKXZr-bEjokTU7tzpd2-KON"},{"do":"wxdraft","src":"stock1.json","keys":["howto3"],"media_id":"dGeuzmnxPZ0cqB1kjRMErnMpiThRnGJegKQIrf77MN7YuEMHz0IyIynHHX2d2DbB"},{"do":"wxdraft","del":["dGeuzmnxPZ0cqB1kjRMErtwwCGB8SiM2VC6ST55ZG746eYKqdnVz-J4HtyYzRC67"]},{"do":"wxdraft","list":1}]}
