@@ -1,1 +1,1 @@
-{"id":"news1796549470","ops":[{"do":"news","latest":30}]}
+{"id": "gd-1796549475", "ops": [{"do": "wxdraft", "list": 1}, {"do": "posts", "type": "yf_guide", "n": 300}]}
