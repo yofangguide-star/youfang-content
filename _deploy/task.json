@@ -1,1 +1,1 @@
-{"id":"tp1796546279","ops":[{"do":"probe","path":"/submit/?type=free","find":["爆个实惠","二手闲置"]},{"do":"probe","path":"/submit/","find":["爆个实惠"]}]}
+{"id":"ct1796548576","ops":[{"do":"posts","type":"city_merchant","n":500}]}
