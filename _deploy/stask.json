@@ -1,1 +1,1 @@
-{"id":"la1796531952","ops":[{"do":"opt","key":"yf_lock_on"},{"do":"launchat","at":"2026-12-06 00:00"}]}
+{"id":"la21796532008","ops":[{"do":"opt","key":"yf_lock_on"},{"do":"opt","key":"yf_launch_at"}]}
