@@ -1,0 +1,14 @@
+{
+    "ok": true,
+    "id": "as1796515590",
+    "hash": "816a7925",
+    "log": [
+        "formsim yf_mlogin：跳转回 \/merchant\/？do=verify&e=eW9mYW5nZ3VpZGVAZ21haWwuY29t",
+        "formsim yf_mlogin：跳转回 \/merchant\/（没带参数）",
+        "formsim yf_submit：跳转回 \/submit\/？rk=77o8SmTfO1mCj5Zm&err=请勾选同意发布规则。",
+        "formsim yf_submit：跳转回 \/submit\/？rk=1xBfbAAnOoD8y83V&err=请勾选同意发布规则。",
+        "posts yf_help 最近 2 条：",
+        "  #5932 [draft] 家具组装帮忙 · burnside | 城市 基督城 | 到期 2026-11-28 | 发布人 rental@joycarrental.co.nz | https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/?post_type=yf_help&p=5932",
+        "  #5887 [draft] 代购跑腿帮忙 · riccarton | 城市 基督城 | 到期 2026-11-22 | 发布人 oscar.zdh@gmail.com | https:\/\/wordpress-1683713-6811752.cloudwaysapps.com\/?post_type=yf_help&p=5887"
+    ]
+}
