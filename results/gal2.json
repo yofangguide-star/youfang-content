@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "gal2",
+    "hash": "175d1d4c",
+    "log": [
+        "probe \/courses\/%e9%9d%92%e5%b0%91%e5%b9%b4%e9%a9%be%e9%a9%b6%e8%af%be\/：身份游客 | HTTP 200 | 长度56452 | 标题「青少年驾驶课 - 有方」 | X-Robots-Tag:noindex, nofollow | yf-tiles×1 | data-lb=\"post\"×5 | yf-album-slide×0 | Fatal×0",
+        "probe \/：身份游客 | HTTP 200 | 长度65169 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | X-Robots-Tag:noindex, nofollow | Fatal×0"
+    ]
+}
