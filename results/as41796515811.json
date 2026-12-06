@@ -1,0 +1,32 @@
+{
+    "ok": true,
+    "id": "as41796515811",
+    "hash": "a5dbe772",
+    "log": [
+        "pmeta #5984 [pending] yf_help 搬家可帮忙 · Burnside",
+        "  yf_helpkind = 我能帮忙",
+        "  yf_helpjob = 搬家",
+        "  yf_area = Burnside",
+        "  yf_valid_until = ",
+        "  yf_time = ",
+        "  yf_hours = ",
+        "  yf_pay = ",
+        "  yf_people = ",
+        "  yf_phone = 021000000",
+        "  _yf_type = help",
+        "  _yf_email = yofangguide@gmail.com",
+        "  _yf_shop = 5357",
+        "pmeta #5985 [pending] yf_help 清洁可帮忙 · Burnside",
+        "  yf_helpkind = 我能帮忙",
+        "  yf_helpjob = 清洁",
+        "  yf_area = Burnside",
+        "  yf_valid_until = ",
+        "  yf_time = ",
+        "  yf_hours = ",
+        "  yf_pay = ",
+        "  yf_people = ",
+        "  yf_phone = 021000000",
+        "  _yf_type = help",
+        "  _yf_email = yofangguide@gmail.com"
+    ]
+}
