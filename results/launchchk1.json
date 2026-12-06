@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "launchchk1",
+    "hash": "a19055b6",
+    "log": [
+        "probe \/：身份游客 | HTTP 200 | 长度65065 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | 即将上线×0 | noindex×0",
+        "probe \/robots.txt：身份游客 | HTTP 200 | 长度159 | 标题「」 | Disallow: \/\n×0 | Disallow: \/×1"
+    ]
+}
