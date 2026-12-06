@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "gal4",
+    "hash": "053830a7",
+    "log": [
+        "probe \/merchants\/%e8%b7%af%e8%bf%87%e9%a9%be%e6%a0%a1\/：身份游客 | HTTP 200 | 长度72563 | 标题「路过驾校 - 有方」 | X-Robots-Tag:noindex, nofollow | yf-tiles×1 | data-lb=\"album\"×12 | data-album×0 | Fatal×0",
+        "probe \/merchants\/joy-car-rental\/：身份游客 | HTTP 404 | 长度39708 | 标题「未找到页面 – 有方」 | X-Robots-Tag:noindex, nofollow | yf-tiles×0 | data-lb=\"album\"×0 | Fatal×0"
+    ]
+}
