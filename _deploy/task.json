@@ -1,1 +1,1 @@
-{"id": "guide-1207-list", "ops": [{"do": "posts", "type": "yf_guide", "n": 300}, {"do": "probe", "path": "/guide/", "find": ["栏目"]}]}
+{"id": "guide-1207-meta", "ops": [{"do": "probe", "path": "/guide/", "raw": "guide-topic/"}, {"do": "pmeta", "id": 5987}, {"do": "pmeta", "id": 5664}, {"do": "pmeta", "id": 5631}]}
