@@ -1,0 +1,22 @@
+{
+    "ok": true,
+    "id": "guide-1207-verify",
+    "hash": "8d74f53d",
+    "log": [
+        "meta 6117 yf_guide_key 已写入",
+        "meta 6118 yf_guide_key 已写入",
+        "posts yf_guide 最近 4 条：",
+        "  #6118 [publish] 爸妈来新西兰探亲：三种访客签证各能住多久、要不要担保、收入线多少 | 城市 无 | 到期 无 | 发布人 无 | https:\/\/youfang.co.nz\/guide\/%e7%88%b8%e5%a6%88%e6%9d%a5%e6%96%b0%e8%a5%bf%e5%85%b0%e6%8e%a2%e4%ba%b2%ef%bc%9a%e4%b8%89%e7%a7%8d%e8%ae%bf%e5%ae%a2%e7%ad%be%e8%af%81%e5%90%84%e8%83%bd%e4%bd%8f%e5%a4%9a%e4%b9%85%e3%80%81%e8%a6%81\/",
+        "  #6117 [publish] 回国带吃的回新西兰：哪些必须申报、哪些带不进来、不申报罚多少 | 城市 无 | 到期 无 | 发布人 无 | https:\/\/youfang.co.nz\/guide\/%e5%9b%9e%e5%9b%bd%e5%b8%a6%e5%90%83%e7%9a%84%e5%9b%9e%e6%96%b0%e8%a5%bf%e5%85%b0%ef%bc%9a%e5%93%aa%e4%ba%9b%e5%bf%85%e9%a1%bb%e7%94%b3%e6%8a%a5%e3%80%81%e5%93%aa%e4%ba%9b%e5%b8%a6%e4%b8%8d%e8%bf%9b\/",
+        "  #5987 [publish] 圣诞新年放假安排：哪几天是公共假期、圣诞节哪些店能开门、能不能买酒 | 城市 无 | 到期 无 | 发布人 无 | https:\/\/youfang.co.nz\/guide\/%e5%9c%a3%e8%af%9e%e6%96%b0%e5%b9%b4%e6%94%be%e5%81%87%e5%ae%89%e6%8e%92%ef%bc%9a%e5%93%aa%e5%87%a0%e5%a4%a9%e6%98%af%e5%85%ac%e5%85%b1%e5%81%87%e6%9c%9f%e3%80%81%e5%9c%a3%e8%af%9e%e8%8a%82%e5%93%aa\/",
+        "  #5880 [publish] 怀孕之后：助产士怎么选，哪些人能享受公费孕产服务 | 城市 无 | 到期 无 | 发布人 无 | https:\/\/youfang.co.nz\/guide\/%e6%80%80%e5%ad%95%e4%b9%8b%e5%90%8e%ef%bc%9a%e5%8a%a9%e4%ba%a7%e5%a3%ab%e6%80%8e%e4%b9%88%e9%80%89%ef%bc%8c%e5%93%aa%e4%ba%9b%e4%ba%ba%e8%83%bd%e4%ba%ab%e5%8f%97%e5%85%ac%e8%b4%b9%e5%ad%95%e4%ba%a7\/",
+        "pmeta #6118 [publish] yf_guide 爸妈来新西兰探亲：三种访客签证各能住多久、要不要担保、收入线多少",
+        "  yf_summary = 普通访客签证 18 个月内最多住 9 个月；父母祖父母签证 3 年、每次最多 6 个月；Parent Boost 最长 5 年、每次不限，担保收入线一人担保一位父母 $72,800。",
+        "  yf_guide_src = 移民局 INZ｜Parent Boost 访客签证|https:\/\/www.immigration.govt.nz\/visas\/parent-boost-visitor-visa\/\n移民局 INZ｜父母类签证收入线调整（2026-04-14 公布）|https:\/\/www.immigration.govt.nz\/about-us\/news-centre\/income-thresholds-to-i",
+        "  yf_guide_checked = 2026-12-07",
+        "  yf_guide_leads = 1",
+        "  yf_guide_key = 普通访客签证：18 个月内最多住 9 个月\n父母祖父母签证：3 年多次往返，每次最多 6 个月，合计 18 个月\nParent Boost：最长 5 年，每次不限，$3,100 起，境外申请\n一人担保一位父母收入线 $72,800，两位 $109,200\n三种都不能在新西兰工作",
+        "probe \/?p=6117：身份游客 | HTTP 200 | 长度59224 | 标题「回国带吃的回新西兰：哪些必须申报、哪些带不进来、不申报罚多少 - 有方」 | $400×4 | 资料来源×2 | 找人办×0",
+        "probe \/?p=6118：身份游客 | HTTP 200 | 长度60412 | 标题「爸妈来新西兰探亲：三种访客签证各能住多久、要不要担保、收入线多少 - 有方」 | 72,800×3 | 资料来源×1 | 找人办×0"
+    ]
+}
