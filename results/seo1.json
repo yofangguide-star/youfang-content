@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "seo1",
+    "hash": "170cbed3",
+    "log": [
+        "probe \/robots.txt：身份游客 | HTTP 200 | 长度159 | 标题「」 | Sitemap×2",
+        "probe \/wp-sitemap.xml：身份游客 | HTTP 200 | 长度2341 | 标题「」 | X-Robots-Tag:noindex, follow | sitemap×46",
+        "probe \/：身份游客 | HTTP 200 | 长度66209 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | google-site-verification×1"
+    ]
+}
