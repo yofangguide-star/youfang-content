@@ -1,1 +1,1 @@
-{"id":"mdet1","ops":[{"do": "pmeta", "id": 6081}, {"do": "pmeta", "id": 6080}, {"do": "pmeta", "id": 6020}, {"do": "pmeta", "id": 5157}, {"do": "pmeta", "id": 5135}, {"do": "pmeta", "id": 5127}, {"do": "pmeta", "id": 5100}, {"do": "pmeta", "id": 5080}, {"do": "pmeta", "id": 5070}, {"do": "pmeta", "id": 5030}, {"do": "pmeta", "id": 4976}, {"do": "pmeta", "id": 4851}, {"do": "pmeta", "id": 4796}]}
+{"id":"stat1","ops":[{"do":"hits","from":"2026-12-01"},{"do":"wxdraft","fans":1}]}
