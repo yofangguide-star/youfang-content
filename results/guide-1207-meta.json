@@ -1,0 +1,29 @@
+{
+    "ok": true,
+    "id": "guide-1207-meta",
+    "hash": "3a2aa444",
+    "log": [
+        "probe \/guide\/：身份游客 | HTTP 200 | 长度51439 | 标题「办事指南 - 有方」",
+        "  源码…yf-gtab is-on\" href=\"https:\/\/youfang.co.nz\/guide\/\">全部<\/a> <a class=\"yf-gtab\" href=\"https:\/\/youfang.co.nz\/guide-topic\/%e5%88%9a%e5%88%b0%e6%96%b0%e8%a5%bf%e5%85%b0\/\">刚到新西兰 <span>4<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/y…",
+        "  源码…%96%b0%e8%a5%bf%e5%85%b0\/\">刚到新西兰 <span>4<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/youfang.co.nz\/guide-topic\/%e8%bd%a6%e4%b8%8e%e9%a9%be%e7%85%a7\/\">车与驾照 <span>4<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/youfang.co.nz…",
+        "  源码…%e4%b8%8e%e9%a9%be%e7%85%a7\/\">车与驾照 <span>4<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/youfang.co.nz\/guide-topic\/%e7%a7%9f%e6%88%bf%e4%b8%8e%e4%bd%8f%e6%88%bf\/\">租房与住房 <span>5<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/y…",
+        "  源码…%b8%8e%e4%bd%8f%e6%88%bf\/\">租房与住房 <span>5<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/youfang.co.nz\/guide-topic\/%e7%9c%8b%e7%97%85%e4%b8%8e%e5%81%a5%e5%ba%b7\/\">看病与健康 <span>3<\/span><\/a> <a class=\"yf-gtab\" href=\"https:\/\/y…",
+        "pmeta #5987 [publish] yf_guide 圣诞新年放假安排：哪几天是公共假期、圣诞节哪些店能开门、能不能买酒",
+        "  yf_summary = 圣诞到新年四个公共假期，周六的两个挪到 12\/28 和 1\/4；圣诞节当天大部分商店不能开，超市酒铺不能卖酒，餐馆酒吧今年起可以。",
+        "  yf_guide_src = https:\/\/www.employment.govt.nz\/leave-and-holidays\/public-holidays\/public-holidays-and-anniversary-dates https:\/\/employment.govt.nz\/leave-and-holidays\/public-holidays\/restricted-trading-days-for-shops ",
+        "  yf_guide_checked = 2026-12-01",
+        "pmeta #5664 [publish] yf_guide 在新西兰买房要找哪些人：律师、贷款顾问、验房师各管什么",
+        "  yf_summary = 买房绕不开的几种专业人士：各管什么、什么时候找、钱怎么付、怎么查资质。还有带你看房的中介到底替谁工作。",
+        "  yf_guide_src = Settled.govt.nz（房地产管理局 REA 的官方买房指南）：组建你的买房团队|https:\/\/www.settled.govt.nz\/buying-a-home\/thinking-of-buying\/building-your-support-team-when-buying\/\nSettled.govt.nz：通过中介买还是私下买（中介替谁工作、买方中介）|https:\/\/settle",
+        "  yf_guide_checked = 2026-11-15",
+        "  yf_guide_leads = 1",
+        "  yf_guide_key = 带你看房的中介是卖家请的、卖家付佣金，不是替你办事的\n看房之前就先选好律师或过户师，并办好贷款预批\n贷款顾问多数由银行付佣金，但怎么收费他必须事先书面告诉你\n验房在出价之前做；拍卖成交没有反悔期，拍卖前必须验完\n有贷款就必须有房屋保险，保险没生效银行不放款",
+        "pmeta #5631 [publish] yf_guide 新西兰 IRD 税号怎么申请：材料、流程、要等多久",
+        "  yf_guide_checked = 2026-11-23",
+        "  yf_guide_src = IRD｜什么时候需要 IRD 号码|https:\/\/www.ird.govt.nz\/managing-my-tax\/ird-numbers\/ird-numbers-for-individuals\/when-you-need-one\nIRD｜刚到新西兰的申请流程|https:\/\/www.ird.govt.nz\/managing-my-tax\/ird-numbers\/ird-numbers-for-i",
+        "  yf_guide_step = 3",
+        "  yf_guide_leads = ",
+        "  yf_summary = 上班、开银行账户、加入 KiwiSaver 都要用。申请免费，刚到新西兰的人最快 2 天拿到。",
+        "  yf_guide_key = 申请不要钱，但没有 IRD 号码，收入按 45% 扣税\n刚到新西兰：护照信息加移民局申请号（澳大利亚护照不用申请号），最快 2 天\n已经在新西兰：要 A 类 + B 类两种证件，10 到 12 个工作日\n网上申请后 20 天内必须带原件去 AA 核验\n只有 AA Centre 能核验，AA Auto Centre 不行"
+    ]
+}
