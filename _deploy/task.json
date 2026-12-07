@@ -1,1 +1,1 @@
-{"id":"gscv1","ops":[{"do":"probe","path":"/","find":["Bq0EIy7wxAJta98GdiAnJuocdU009mwHn6AI4NRIr1I","google-site-verification"]}]}
+{"id":"pt1208a","ops":[{"do":"selftest"},{"do":"health","warm":1},{"do":"log","name":"yf_news_log","n":40},{"do":"news","latest":1},{"do":"partner","n":5},{"do":"stuck"},{"do":"log","kind":"review","n":20},{"do":"hits","from":"2026-12-07"}]}
