@@ -1,0 +1,14 @@
+{
+    "ok": true,
+    "id": "pt1209d",
+    "hash": "e59648ba",
+    "log": [
+        "dupcheck https:\/\/www.police.govt.nz\/news\/release\/warrant-arrest-penetekoso-seuamuli-0：已有稿 #6130（publish）",
+        "dupcheck https:\/\/www.police.govt.nz\/news\/release\/no-such-release-xyz：没写过",
+        "unpub 6130：收回 1 篇",
+        "unpub 6116：收回 1 篇",
+        "dupcheck https:\/\/www.police.govt.nz\/news\/release\/warrant-arrest-penetekoso-seuamuli-0：已有稿 #6130（draft）",
+        "probe \/news\/：身份游客 | HTTP 200 | 长度48419 | 标题「新闻政策 - 有方」 | 持逮捕令的20岁男子×0 | 初步判断有人重伤×0 | 逮捕令征集线索×0 | 一名摩托车手死亡×1",
+        "probe \/：身份游客 | HTTP 200 | 长度67080 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | Fatal error×0 | Warning:×0"
+    ]
+}
