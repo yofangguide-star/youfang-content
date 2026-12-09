@@ -1,1 +1,1 @@
-{"id":"pt1210b","ops":[{"do":"news","show":6145},{"do":"news","show":6147},{"do":"news","show":6143},{"do":"news","show":6146},{"do":"news","show":6142},{"do":"probe","path":"/robots.txt","find":["Disallow: /wp-admin","Sitemap","Allow"]}]}
+{"id":"pt1210c","ops":[{"do":"news","unpub":[6145]},{"do":"news","fix":[{"id":6147,"find":"救援人员仍在现场工作，该路段仍然封闭。","to":"该路段封闭，之后以国道路况或警方最新通知为准。"}]},{"do":"news","show":6147},{"do":"news","show":6145},{"do":"probe","path":"/news/","find":["有人重伤","利特尔顿隧道附近车祸致1人死亡"]}]}
