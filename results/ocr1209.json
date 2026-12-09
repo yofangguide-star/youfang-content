@@ -1,0 +1,8 @@
+{
+    "ok": true,
+    "id": "ocr1209",
+    "hash": "bad4107e",
+    "log": [
+        "adsync 央行利率 {\"rate\":3,\"date\":\"2026-12-09\",\"move\":\"hike\",\"vote\":\"\",\"next\":\"2027-02-10\",\"src\":\"https:\\\/\\\/www.rbnz.govt.nz\\\/\"}（共 2 次记录）"
+    ]
+}
