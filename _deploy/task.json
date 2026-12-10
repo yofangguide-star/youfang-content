@@ -1,10 +1,5 @@
-{"id":"patrol-1211-b","ops":[
-{"do":"inbox","from":"police","n":3,"full":1},
-{"do":"inbox","from":"blogtrottr","n":3},
-{"do":"inbox","n":40},
+{"id":"patrol-1211-c","ops":[
+{"do":"news","fix":[{"id":6132,"find":"两名摩托车手和一辆车辆","to":"两辆摩托车和两辆车（警方12月10日更正了此前“一辆车”的说法）"}]},
 {"do":"news","show":6132},
-{"do":"news","show":6120},
-{"do":"news","show":6171},
-{"do":"news","show":6170},
-{"do":"weekly"}
+{"do":"probe","path":"/news/","find":["两辆摩托车和两辆车","两名摩托车手和一辆车辆"]}
 ]}
