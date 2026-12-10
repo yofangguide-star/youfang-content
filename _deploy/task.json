@@ -1,1 +1,24 @@
-{"id":"gsc5xx","ops":[{"do":"probe","path":"/about/","find":["noindex"]},{"do":"probe","path":"/merchants/shanghai-bistro-and-bar/","find":["noindex"]},{"do":"probe","path":"/news-type/warning/","find":["noindex"]},{"do":"probe","path":"/merchants/cmr-panel-and-paint/","find":["noindex"]}]}
+{"id":"patrol-1211-a","ops":[
+{"do":"selftest"},
+{"do":"health","warm":1},
+{"do":"log","name":"yf_news_log","n":40},
+{"do":"news","latest":1},
+{"do":"partner","n":5},
+{"do":"stuck"},
+{"do":"log","kind":"review","n":20},
+{"do":"probe","path":"/","find":["noindex","有方"]},
+{"do":"probe","path":"/news/","find":["noindex"]},
+{"do":"probe","path":"/go/","find":["noindex"]},
+{"do":"probe","path":"/road/","find":["noindex"]},
+{"do":"probe","path":"/guide/","find":["noindex"]},
+{"do":"probe","path":"/merchants/","find":["noindex"]},
+{"do":"probe","path":"/events/","find":["noindex"]},
+{"do":"probe","path":"/robots.txt","find":["Disallow: /\n","Disallow"]},
+{"do":"hits","from":"2026-12-07"},
+{"do":"creq"},
+{"do":"efdata"},
+{"do":"reports"},
+{"do":"leads"},
+{"do":"news","drafts":1},
+{"do":"inbox"}
+]}
