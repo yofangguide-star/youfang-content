@@ -1,0 +1,11 @@
+{
+    "ok": true,
+    "id": "gsc5xx",
+    "hash": "ec07ee38",
+    "log": [
+        "probe \/about\/：身份游客 | HTTP 200 | 长度48927 | 标题「关于我们 - 有方」 | noindex×0",
+        "probe \/merchants\/shanghai-bistro-and-bar\/：身份游客 | HTTP 200 | 长度68940 | 标题「Shanghai Bistro and Bar - 有方」 | X-Robots-Tag:noindex, follow | noindex×0",
+        "probe \/news-type\/warning\/：身份游客 | HTTP 200 | 长度48586 | 标题「安全预警 - 有方」 | noindex×0",
+        "probe \/merchants\/cmr-panel-and-paint\/：身份游客 | HTTP 200 | 长度69061 | 标题「CMR Panel and Paint - 有方」 | X-Robots-Tag:noindex, follow | noindex×0"
+    ]
+}
