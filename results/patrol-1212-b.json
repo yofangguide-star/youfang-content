@@ -1,0 +1,26 @@
+{
+    "ok": true,
+    "id": "patrol-1212-b",
+    "hash": "c69ae754",
+    "log": [
+        "try ✗ 税务局 IRD：列表读取失败（HTTP 503）",
+        "news 体检：已记录 seen 1471 条",
+        "  税务局 IRD：读取失败（HTTP 503）",
+        "  国家网络安全中心 NCSC（诈骗提醒）：抓到 12 条，新 0 条，第一条「4 December 2026 Preparing for Post-Quant」",
+        "  移民局 INZ：抓到 20 条，新 0 条，第一条「Broken promises and unpaid wages: Auckla」",
+        "  社会发展部 MSD（养老金、福利）：抓到 7 条，新 0 条，第一条「Media Releases」",
+        "  卫生部 Ministry of Health：抓到 10 条，新 0 条，第一条「Abortion Annual Report 2026 now publishe」，订阅源自带正文 630 字",
+        "  驻奥克兰总领馆：抓到 27 条，新 0 条，第一条「关于对新西兰等国延长单方面免签政策的通知」",
+        "  驻克赖斯特彻奇总领馆：抓到 26 条，新 0 条，第一条「关于对新西兰等国延长单方面免签政策的通知 Notice on Extending」",
+        "  驻新西兰使馆：抓到 29 条，新 0 条，第一条「中国与新西兰关系」",
+        "  基督城市政府：抓到 24 条，新 0 条，第一条「Long Term Plan formal meeting set for 15」，订阅源自带正文 2116 字",
+        "  基督城市政府征求意见：抓到 30 条，新 0 条，第一条「register to present」",
+        "  警察 NZ Police：抓到 10 条，新 0 条，第一条「Senior Data Insights Analyst」，订阅源自带正文 118 字",
+        "  WorkSafe 职场安全：抓到 20 条，新 0 条，第一条「One new member and five reappointments t」，订阅源自带正文 0 字",
+        "show #6176 [publish] 奥克兰Sandringham一住宅内两人死亡，警方展开调查 | 摘要：奥克兰Sandringham的Haverstock Road一处住宅内有两人死亡，警方已展开调查，目前没有寻找其他相关人员，也认为对公众没有风险。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/sandringham-deaths-under-investigation | 正文：新西兰警方（New Zealand Police）通报，奥克兰 Sandringham 区有两人死亡，警方已就此展开调查。事情经过据奥克兰市刑事调查组（Auckland City CIB）代理探长 Natalie Nelson 介绍，当天上午约 9 点 33 分，警方接到报案，称 Haverstock Road 一处住宅内有人失去意识。警方到场后找到这名人员。尽管急救人员全力抢救，该人仍未能救回，在现场去世。警员在搜查该住宅时，在屋内发现第二人，经确认已死亡。目前的调查情况调查仍处于早期阶段，警方目前没有在寻找与此事有关的其他人。警方认为对公众没有风险。警方正在等待现场勘查完成，以便弄清事件的经过。对社区的影响警方表示，这类事件会让社区感到不安，警方会尽力回答各方的疑问。调查期间，警方正向死者家属和邻居提供支持。附近居民会看到该区域警力增加。警方表示，之后有新的信息会再通报。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "show #6175 [publish] 丰盛湾东部警署被砸窗并起火，警方征集线索 | 摘要：Tāneatua警署昨夜数扇窗户被砸，室内有人点火。警方呼吁目击者和持有监控录像的居民提供线索。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/police-investigating-damage-t%C4%81neatua-police-station | 正文：新西兰警方（NZ Police）通报，Tāneatua警署昨夜多扇窗户被砸，署内还有人点火，警方正在调查。发生了什么警方说，警报在午夜刚过时响起。据警方介绍，本周早些时候，这个警署的窗户已被砸过一次，这次的破坏是在那之后发生的。警方已安排专门小组调查，称要让责任人承担后果。警方感谢新西兰消防与应急署（Fire and Emergency New Zealand）的志愿消防员在警报响起后迅速赶到。居民会看到什么东丰盛湾（Eastern Bay of Plenty）片区指挥官 Nicky Cooney 督察表示，当天该地区的警力会增加，居民会看到更多警察。警方在找什么线索如果你在午夜前后在 Tuhoe Street 或附近看到可疑情况，或者有相关的监控录像，请联系警方：拨打 105，或在网上提交：105.police.govt.nz也可以匿名联系 Crime Stoppers，电话 0800 555 111原通报没有提到有人被捕或被起诉，也没有说明有无人员受伤。本文根据警察 NZ Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "show #6177 [publish] 怀卡托东区警方搜查三处地址，查扣七辆越野摩托车 | 摘要：怀卡托东区警方在三处地址执行搜查令，查扣七辆越野摩托车，均未登记、无车检。两人因危险驾驶和拒不停车被转交青少年援助组。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/seven-dirt-bikes-seized-following-search-warrants | 正文：新西兰警方（New Zealand Police）通报，怀卡托（Waikato）东区警方当天在三处不同地址执行了一系列搜查令，查扣七辆越野摩托车。这是警方整治当地反社会道路使用行为的一部分。起因最近几周，警方接到不少市民投诉，反映有人在公共场所骑车扰民、行为危险，涉及 Waharoa 乡村地区的道路和公园。怀卡托东区指挥官 Mike Henwood 督察说，投诉内容详细、质量高，从一开始就对调查帮助很大。警方已确认的情况被查扣的摩托车全部未登记，也没有车检证（warrant）。有两人因危险驾驶和拒不停车，被转交警方青少年援助组（Youth Aid）。Henwood 表示，这类行为在公共场所既危险，也让社区居民不安，完全不能接受。看到危险骑行怎么办警方呼吁，如果看到有人骑车危及他人安全，请及时联系警方。即使警方当时无法安全地找到并拦下骑手，也会跟进处理，这次查扣就是这样做的。一般情况下，可拨打 105，或上网 105.police.govt.nz 报案。如果有人的人身安全受到紧急威胁，请拨打 111。也可以通过 Crime Stoppers 匿名提供线索，电话 0800 555 111。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "show #6120 [publish] 警方就一名20岁男子的逮捕令征集线索 | 摘要：新西兰警方为20岁男子Penetekoso Seuamuli发出逮捕令，称其因暴力犯罪被通缉并在躲避警方，呼吁知情者提供下落。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/warrant-arrest-penetekoso-seuamuli-0 | 正文：新西兰警方（New Zealand Police）发出通报，就20岁男子 Penetekoso Seuamuli 的下落向公众征集信息。警方称，他已被发出逮捕令，目前正在躲避警方。警方通报的内容警方因暴力犯罪通缉此人。据警方了解，他在 Waitematā 和西奥克兰一带有社交联系。警方认为他是危险人物，请勿上前接触。警方相信社区里有人在帮助他，并掌握他的下落。警方提醒，任何人如果协助或窝藏他，就是在犯法，可被判处监禁。如何提供线索如果见过此人，或有任何有助于找到他的信息，请拨打 105，并报参考编号 260908\/2597。也可以匿名联系 Crime Stoppers，电话 0800 555 111。以上内容均来自警方通报。通报只说明此人被发出逮捕令，没有公布具体罪名或案情细节。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "show #6171 [publish] 警方抓获违反保释条件的被通缉男子 | 摘要：警方通报，一名因违反保释条件而曾被发出逮捕令的33岁男子，已在 Point England 一处住址被捕，预定明天在奥克兰地区法院出庭。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/wanted-man-located-1 | 正文：新西兰警方（New Zealand Police）通报，此前因违反保释条件而成为逮捕令（warrant to arrest）对象的一名男子已经被找到。已确认的情况被捕男子33岁，此前因违反保释条件而成为逮捕令（warrant to arrest）的对象。他于通报当天早些时候在奥克兰 Point England 的一处住址被捕，警方称抓捕过程顺利，没有发生意外。他预定于通报次日（原文为“明天”）在奥克兰地区法院（Auckland District Court）出庭。警方的说明警方感谢此前转发征集线索通告的市民。通报没有提供这名男子的姓名，也没有说明他原先所涉案件的详情。目前原文只确认了上述事实，案件后续进展以法院和警方之后发布的消息为准。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。"
+    ]
+}
