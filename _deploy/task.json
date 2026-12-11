@@ -1,1 +1,26 @@
-{"id": "patrol-1211-mail", "ops": [{"do": "mail", "to": "yofangguide@gmail.com", "subject": "巡检报告 12-11", "body": "昨天（12-10）浏览 260 次 · 访客 95 位；上线以来累计浏览 683 次 · 访客 253 位\n\n22 个数据源全部正常，七个页面都打得开、没有屏蔽搜索引擎，昨天发了 7 篇新闻，API 本月预计用 8 美元左右。没有卡住的待审信息，没有新的合作咨询、举报、认领或下架申请。\n\n需要你做的\n· Beehive 政府公告（Blogtrottr 转发）收稿箱里仍然一封都没有，等你有空登录 Blogtrottr 看一眼。\n\n我修好的\n· 韦尔斯福德车祸那篇（#6132）：警方 12-10 发了更正，涉事的是两辆摩托车和两辆车，不是一辆车。更正邮件被机器当成「不在范围」跳过了，稿子没跟着改。我已把摘要和正文改过来，并复查确认。\n\n我在观察的\n· 警方的更正类邮件目前不会自动改旧稿，先靠每天巡检人工看，已写进手册。\n· 12-08 发的点名通缉稿（#6120，20 岁男子）还挂着。这个环境查不了警察官网，收稿箱里也没有他落网的通报，暂时保留。\n· 三篇核查没过的旧草稿（11 月底的警方稿：福克斯顿海滩 9 人获救、奥克兰商铺入室盗窃、Swannanoa 致命车祸）已过时效，不打算再发。\n· 周四的「周末去哪」分享图已按时发给你（12-10 17:00，共 88 个活动）。\n· 本月还没有线索；上月 4 条（JOY Car Rental 3 条，另 1 条是自测店铺）。\n· 自检唯一「不过」的还是 #4962（你确认过保留）。"}]}
+{"id":"patrol-1212-a","ops":[
+{"do":"selftest"},
+{"do":"health","warm":1},
+{"do":"log","name":"yf_news_log","n":40},
+{"do":"news","latest":1},
+{"do":"partner","n":5},
+{"do":"stuck"},
+{"do":"log","kind":"review","n":20},
+{"do":"probe","path":"/","find":["noindex","有方"]},
+{"do":"probe","path":"/news/","find":["noindex"]},
+{"do":"probe","path":"/go/","find":["noindex"]},
+{"do":"probe","path":"/road/","find":["noindex"]},
+{"do":"probe","path":"/guide/","find":["noindex"]},
+{"do":"probe","path":"/merchants/","find":["noindex"]},
+{"do":"probe","path":"/events/","find":["noindex"]},
+{"do":"probe","path":"/robots.txt","find":["Disallow: /\n","Disallow"]},
+{"do":"hits","from":"2026-12-07"},
+{"do":"creq"},
+{"do":"efdata"},
+{"do":"reports"},
+{"do":"leads"},
+{"do":"news","drafts":1},
+{"do":"inbox"},
+{"do":"inbox","from":"police","n":8,"full":1},
+{"do":"inbox","from":"blogtrottr","n":3}
+]}
