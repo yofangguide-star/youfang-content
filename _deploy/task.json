@@ -1,1 +1,1 @@
-{"id":"gscchk4","ops":[{"do":"probe","path":"/merchants/shanghai-bistro-and-bar/","find":["x"]},{"do":"probe","path":"/news/?x=1","find":["x"]}]}
+{"id":"flush1","ops":[{"do":"flushrw"},{"do":"probe","path":"/merchants/shanghai-bistro-and-bar/","find":["noindex"]},{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/guide/","find":["noindex"]},{"do":"probe","path":"/merchants/","find":["noindex"]}]}
