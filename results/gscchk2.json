@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "gscchk2",
+    "hash": "e895d15b",
+    "log": [
+        "probe \/：身份游客 | HTTP 200 | 长度67800 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | noindex×0",
+        "probe \/guides\/：身份游客 | HTTP 404 | 长度40947 | 标题「未找到页面 – 有方」 | noindex×1"
+    ]
+}
