@@ -1,1 +1,1 @@
-{"id":"gscchk1212","ops":[{"do":"probe","path":"/","find":["noindex"]},{"do":"probe","path":"/robots.txt","find":["Disallow: /\n"]},{"do":"probe","path":"/wp-sitemap.xml","find":["<sitemap>"]},{"do":"probe","path":"/guide/","find":["noindex"]}]}
+{"id":"gscchk2","ops":[{"do":"probe","path":"/","find":["noindex"]},{"do":"probe","path":"/guides/","find":["noindex"]}]}
