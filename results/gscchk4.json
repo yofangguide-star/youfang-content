@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "gscchk4",
+    "hash": "a18e6e2b",
+    "log": [
+        "probe \/merchants\/shanghai-bistro-and-bar\/：身份游客 | HTTP 404 | 长度41087 | 标题「未找到页面 – 有方」 | x×188",
+        "probe \/news\/?x=1：身份游客 | HTTP 404 | 长度40941 | 标题「未找到页面 – 有方」 | x×189"
+    ]
+}
