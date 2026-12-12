@@ -1,1 +1,1 @@
-{"id":"gscchk2","ops":[{"do":"probe","path":"/","find":["noindex"]},{"do":"probe","path":"/guides/","find":["noindex"]}]}
+{"id":"gscchk3","ops":[{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/merchants/","find":["noindex"]},{"do":"probe","path":"/go/","find":["noindex"]}]}
