@@ -1,1 +1,1 @@
-{"id":"flush1","ops":[{"do":"flushrw"},{"do":"probe","path":"/merchants/shanghai-bistro-and-bar/","find":["noindex"]},{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/guide/","find":["noindex"]},{"do":"probe","path":"/merchants/","find":["noindex"]}]}
+{"id":"flush2","ops":[{"do":"probe","path":"/merchants/","find":["noindex"]},{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/","find":["noindex"]},{"do":"hits","from":"2026-12-07"}]}
