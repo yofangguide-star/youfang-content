@@ -1,1 +1,1 @@
-{"id":"gscchk3","ops":[{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/merchants/","find":["noindex"]},{"do":"probe","path":"/go/","find":["noindex"]}]}
+{"id":"gscchk4","ops":[{"do":"probe","path":"/merchants/shanghai-bistro-and-bar/","find":["x"]},{"do":"probe","path":"/news/?x=1","find":["x"]}]}
