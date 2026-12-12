@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "flush1",
+    "hash": "ff37280f",
+    "log": [
+        "flushrw 网址规则 98 → 499 条；city_merchant 已注册：是",
+        "probe \/merchants\/shanghai-bistro-and-bar\/：身份游客 | HTTP 200 | 长度68937 | 标题「Shanghai Bistro and Bar - 有方」 | X-Robots-Tag:noindex, follow | noindex×0",
+        "probe \/news\/：身份游客 | HTTP 200 | 长度49233 | 标题「新闻政策 - 有方」 | noindex×0",
+        "probe \/guide\/：身份游客 | HTTP 200 | 长度52503 | 标题「办事指南 - 有方」 | noindex×0",
+        "probe \/merchants\/：身份游客 | HTTP 200 | 长度62183 | 标题「商家 - 有方」 | noindex×0"
+    ]
+}
