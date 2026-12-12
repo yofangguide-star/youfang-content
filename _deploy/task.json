@@ -1,12 +1,9 @@
-{"id":"patrol-1213-b","ops":[
-{"do":"news","show":6180},
+{"id":"patrol-1213-c","ops":[
+{"do":"news","fix":[
+{"id":6181,"find":"Main Road 在该路口已被封闭。","to":"警方通报发布时 Main Road 在该路口封闭。"},
+{"id":6181,"find":"的路段已设置警戒线。","to":"的路段在通报发布时设有警戒线。"},
+{"id":6181,"find":"警方提醒司机改走镇上的其他道路。","to":"之后是否恢复通行，以警方最新通知为准。"}
+]},
 {"do":"news","show":6181},
-{"do":"inbox","from":"police","n":8},
-{"do":"inbox","n":25},
-{"do":"news","ls":1},
-{"do":"probe","path":"/?p=6181","find":["noindex","一人重伤"]},
-{"do":"probe","path":"/?p=4851","find":["noindex","JOY"]},
-{"do":"probe","path":"/?p=5641","find":["noindex","租"]},
-{"do":"probe","path":"/rental-prices/","find":["noindex"]},
-{"do":"probe","path":"/robots.txt","show":"Disallow"}
+{"do":"probe","path":"/?p=6181","find":["已被封闭","改走","通报发布时"]}
 ]}
