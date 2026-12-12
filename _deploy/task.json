@@ -1,1 +1,23 @@
-{"id":"flush2","ops":[{"do":"probe","path":"/merchants/","find":["noindex"]},{"do":"probe","path":"/news/","find":["noindex"]},{"do":"probe","path":"/","find":["noindex"]},{"do":"hits","from":"2026-12-07"}]}
+{"id":"patrol-1213-a","ops":[
+{"do":"selftest"},
+{"do":"health","warm":1},
+{"do":"log","name":"yf_news_log","n":60},
+{"do":"news","latest":1},
+{"do":"partner","n":5},
+{"do":"stuck"},
+{"do":"log","kind":"review","n":20},
+{"do":"probe","path":"/","find":["noindex","有方"]},
+{"do":"probe","path":"/news/","find":["noindex"]},
+{"do":"probe","path":"/go/","find":["noindex"]},
+{"do":"probe","path":"/road/","find":["noindex"]},
+{"do":"probe","path":"/guide/","find":["noindex"]},
+{"do":"probe","path":"/merchants/","find":["noindex"]},
+{"do":"probe","path":"/events/","find":["noindex"]},
+{"do":"probe","path":"/robots.txt","find":["Disallow: /\n","Disallow"]},
+{"do":"hits","from":"2026-12-07"},
+{"do":"creq"},
+{"do":"efdata"},
+{"do":"news","drafts":1},
+{"do":"reports"},
+{"do":"leads"}
+]}
