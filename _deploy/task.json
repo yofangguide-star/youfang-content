@@ -1,1 +1,1 @@
-{"id":"wxtue3","ops":[{"do":"wxdraft","del":["dGeuzmnxPZ0cqB1kjRMErhZrTiE5o42Kw5GiJiZCvL9p2y5IsPY07i0nrYaU8X3v"]},{"do":"wxdraft","list":1}]}
+{"id":"patrol1214a","ops":[{"do":"selftest"},{"do":"health","warm":1},{"do":"log","name":"yf_news_log","n":40},{"do":"news","latest":1},{"do":"stuck"},{"do":"partner","n":5},{"do":"hits","from":"2026-12-07"}]}
