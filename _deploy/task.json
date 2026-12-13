@@ -1,1 +1,1 @@
-{"id":"wk1c","ops":[{"do":"mstat","ym":"202612"}]}
+{"id":"wk1d","ops":[{"do":"posts","type":"yf_guide","n":500},{"do":"posts","type":"yf_news","n":1000}]}
