@@ -1,0 +1,17 @@
+{
+    "ok": true,
+    "id": "wk1c",
+    "hash": "89cd437f",
+    "log": [
+        "mstat yf_stat_click_email_202612 合计 1（1 家）",
+        "mstat yf_stat_click_map_202612 合计 1（1 家）",
+        "mstat yf_stat_click_phone_202612 合计 9（7 家）",
+        "mstat yf_stat_click_share_202612 合计 8（2 家）",
+        "mstat yf_stat_click_social_202612 合计 3（1 家）",
+        "mstat yf_stat_click_website_202612 合计 3（3 家）",
+        "mstat yf_stat_click_whatsapp_202612 合计 1（1 家）",
+        "mstat yf_stat_click_wxqr_202612 合计 10（4 家）",
+        "mstat yf_stat_click_xhsqr_202612 合计 4（3 家）",
+        "mstat yf_stat_view_202612 合计 179（30 家）"
+    ]
+}
