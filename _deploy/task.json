@@ -1,1 +1,1 @@
-{"id":"wk1b","ops":[{"do": "pmeta", "id": 6150}, {"do": "pmeta", "id": 6126}, {"do": "probe", "path": "/merchants/", "find": ["x"]}]}
+{"id":"wk1c","ops":[{"do":"mstat","ym":"202612"}]}
