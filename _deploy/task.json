@@ -1,1 +1,1 @@
-{"id":"wk1a","ops":[{"do":"mlist","claimed":1,"n":1000},{"do":"hits","from":"2026-12-07"}]}
+{"id":"wk1b","ops":[{"do": "pmeta", "id": 6150}, {"do": "pmeta", "id": 6126}, {"do": "probe", "path": "/merchants/", "find": ["x"]}]}
