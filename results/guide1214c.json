@@ -1,0 +1,16 @@
+{
+    "ok": true,
+    "id": "guide1214c",
+    "hash": "8ed94e3c",
+    "log": [
+        "probe \/guide\/%e7%88%b8%e5%a6%88%e6%9d%a5%e6%96%b0%e8%a5%bf%e5%85%b0%e6%8e%a2%e4%ba%b2%ef%bc%9a%e4%b8%89%e7%a7%8d%e8%ae%bf%e5%ae%a2%e7%ad%be%e8%af%81%e5%90%84%e8%83%bd%e4%bd%8f%e5%a4%9a%e4%b9%85%e3%80%81%e8%a6%81\/：身份游客 | HTTP 200 | 长度61744 | 标题「爸妈来新西兰探亲：三种访客签证各能住多久、要不要担保、收入线多少 - 有方」",
+        "probe \/guide\/%e5%9b%9e%e5%9b%bd%e5%b8%a6%e5%90%83%e7%9a%84%e5%9b%9e%e6%96%b0%e8%a5%bf%e5%85%b0%ef%bc%9a%e5%93%aa%e4%ba%9b%e5%bf%85%e9%a1%bb%e7%94%b3%e6%8a%a5%e3%80%81%e5%93%aa%e4%ba%9b%e5%b8%a6%e4%b8%8d%e8%bf%9b\/：身份游客 | HTTP 200 | 长度60556 | 标题「回国带吃的回新西兰：哪些必须申报、哪些带不进来、不申报罚多少 - 有方」",
+        "pmeta #5631 [publish] yf_guide 新西兰 IRD 税号怎么申请：材料、流程、要等多久",
+        "  yf_guide_checked = 2026-11-23",
+        "  yf_guide_src = IRD｜什么时候需要 IRD 号码|https:\/\/www.ird.govt.nz\/managing-my-tax\/ird-numbers\/ird-numbers-for-individuals\/when-you-need-one\nIRD｜刚到新西兰的申请流程|https:\/\/www.ird.govt.nz\/managing-my-tax\/ird-numbers\/ird-numbers-for-i",
+        "  yf_guide_step = 3",
+        "  yf_guide_leads = ",
+        "  yf_summary = 上班、开银行账户、加入 KiwiSaver 都要用。申请免费，刚到新西兰的人最快 2 天拿到。",
+        "  yf_guide_key = 申请不要钱，但没有 IRD 号码，收入按 45% 扣税\n刚到新西兰：护照信息加移民局申请号（澳大利亚护照不用申请号），最快 2 天\n已经在新西兰：要 A 类 + B 类两种证件，10 到 12 个工作日\n网上申请后 20 天内必须带原件去 AA 核验\n只有 AA Centre 能核验，AA Auto Centre 不行"
+    ]
+}
