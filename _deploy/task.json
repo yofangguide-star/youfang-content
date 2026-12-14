@@ -1,1 +1,1 @@
-{"id": "patrol1215b", "ops": [{"do": "probe", "path": "/robots.txt", "find": ["Disallow: /\n", "Disallow: /wp-admin/", "Sitemap"], "show": "User-agent"}, {"do": "inbox", "from": "blogtrottr", "n": 3}, {"do": "inbox", "from": "comcom", "n": 2}, {"do": "inbox", "from": "police", "n": 30}, {"do": "probe", "path": "/?p=6196", "find": ["noindex", "封闭"]}, {"do": "probe", "path": "/submit/", "find": ["会员"]}]}
+{"id": "patrol1215c", "ops": [{"do": "news", "show": 6183}, {"do": "inbox", "from": "police", "n": 12, "full": 1}]}
