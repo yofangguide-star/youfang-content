@@ -1,1 +1,1 @@
-{"id": "patrol1216d", "ops": [{"do": "news", "fix": [{"id": 6202, "find": "警方在Facebook上发布了该视频", "to": "可在警方通报原文中查看"}]}, {"do": "news", "show": 6202}]}
+{"id": "patrol1216e", "ops": [{"do": "news", "publish": [6202]}, {"do": "probe", "path": "/?p=6202", "find": ["Eaglecrest", "Facebook上发布", "警方通报原文中查看"]}]}
