@@ -1,1 +1,1 @@
-{"id":"stmail1","ops":[{"do":"mail","to":"pandaisbear1207@gmail.com","subject":"测试","body":"测试站发信测试"}]}
+{"id":"stmail2","ops":[{"do":"mailtest","to":"pandaisbear1207@gmail.com"},{"do":"mailtest","to":"oscar.zdh@gmail.com"}]}
