@@ -1,1 +1,1 @@
-{"id":"stfb1","ops":[{"do":"pmeta","id":5971},{"do":"probe","path":"/fb/","find":["Listings"]}]}
+{"id":"stmail1","ops":[{"do":"mail","to":"pandaisbear1207@gmail.com","subject":"测试","body":"测试站发信测试"}]}
