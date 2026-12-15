@@ -1,0 +1,9 @@
+{
+    "ok": true,
+    "id": "stmail2",
+    "hash": "326692fc",
+    "log": [
+        "mailtest pandaisbear1207@gmail.com：白名单 是 | wp_mail 失败 | 错误：403: validation_error\r\nThe wordpress-1683713-6811752.cloudwaysapps.com domain is not verified. Please, add and verify your domain on https:\/\/resend.com\/domains",
+        "mailtest oscar.zdh@gmail.com：白名单 是 | wp_mail 失败 | 错误：403: validation_error\r\nThe wordpress-1683713-6811752.cloudwaysapps.com domain is not verified. Please, add and verify your domain on https:\/\/resend.com\/domains"
+    ]
+}
