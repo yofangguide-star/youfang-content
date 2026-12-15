@@ -1,1 +1,1 @@
-{"id": "patrol1216c", "ops": [{"do": "news", "show": 6202}, {"do": "news", "latest": 30}, {"do": "inbox", "from": "blogtrottr", "n": 3}, {"do": "inbox", "from": "police", "n": 10, "full": 1}]}
+{"id": "patrol1216d", "ops": [{"do": "news", "fix": [{"id": 6202, "find": "警方在Facebook上发布了该视频", "to": "可在警方通报原文中查看"}]}, {"do": "news", "show": 6202}]}
