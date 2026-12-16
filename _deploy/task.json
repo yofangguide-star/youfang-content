@@ -1,1 +1,1 @@
-{"id": "patrol1217c", "ops": [{"do": "news", "show": 6221}, {"do": "inbox", "from": "police", "n": 12, "full": 1}, {"do": "news", "latest": 45}]}
+{"id": "patrol1217d", "ops": [{"do": "probe", "path": "/?s=暗网", "find": ["暗网", "没有找到", "/news/"]}, {"do": "probe", "path": "/?s=四分之一吨", "find": ["四分之一吨", "加密货币"]}, {"do": "news", "dupcheck": "https://www.police.govt.nz/news/release/nearly-quarter-tonne-drugs-seized-after-nz-police-take-part-coordinated-global-crackdown-dark-web"}, {"do": "inbox", "requeue_dry": 1, "from": "police", "n": 80}]}
