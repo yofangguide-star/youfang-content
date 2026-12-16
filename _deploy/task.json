@@ -1,1 +1,1 @@
-{"id": "patrol1217f", "ops": [{"do": "pmeta", "s": "暗网", "type": "yf_news"}, {"do": "pmeta", "s": "加密货币", "type": "yf_news"}, {"do": "posts", "type": "yf_news", "n": 130}]}
+{"id": "patrol1217g", "ops": [{"do": "news", "show": 5924}]}
