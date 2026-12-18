@@ -1,1 +1,1 @@
-{"id":"patrol1219b","ops":[{"do":"probe","path":"/?p=6237","find":["noindex","Fatal error"]},{"do":"news","show":6231},{"do":"inbox","from":"police","n":1,"full":1}]}
+{"id":"patrol1219c","ops":[{"do":"news","show":6181}]}
