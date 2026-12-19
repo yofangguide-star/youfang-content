@@ -1,1 +1,1 @@
-{"id": "patrol1220d", "ops": [{"do": "news", "roadclean": [6242, 6239, 6240]}, {"do": "probe", "path": "/?p=6242", "find": ["绕行", "Kensington", "以国道路况或警方最新通知为准"]}, {"do": "probe", "path": "/?p=6239", "find": ["仍然封闭", "以国道路况或警方最新通知为准"]}, {"do": "probe", "path": "/?p=6240", "find": ["警戒线", "重新开放"]}, {"do": "selftest"}]}
+{"id": "patrol1220e", "ops": [{"do": "recheck", "id": 5636}, {"do": "recheck", "id": 5664}, {"do": "recheck", "id": 5839}, {"do": "recheck", "id": 5842}]}
