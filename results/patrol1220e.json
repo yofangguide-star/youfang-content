@@ -1,0 +1,11 @@
+{
+    "ok": true,
+    "id": "patrol1220e",
+    "hash": "842e87c4",
+    "log": [
+        "recheck #5636 [skip] 来源都没抓到：https:\/\/www.nzta.govt.nz\/travelling-on-our-roads\/visitors-and-new-residents\/driving-on-nz-roads\/time-limit-extended-for-driving-on-an-overseas-licence（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/converting-to-nz-driver-licence\/converting-a-car-licence\/converting-a-car-licence-from-a-non-exempt-country（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/converting-to-nz-driver-licence\/converting-a-car-licence（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/converting-to-nz-driver-licence\/approved-translators（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/converting-to-nz-driver-licence\/overseas-conversion-driver-licensing-agents（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/sit-a-driving-test\/test-fees（抓回来的内容太短，可能被挡了）；https:\/\/www.nzta.govt.nz\/driver-licences\/converting-to-nz-driver-licence（抓回来的内容太短，可能被挡了）",
+        "recheck #5664 [skip] 来源都没抓到：https:\/\/www.settled.govt.nz\/buying-a-home\/thinking-of-buying\/building-your-support-team-when-buying\/（HTTP 403）；https:\/\/settled.govt.nz\/buying-a-home\/finding-a-property\/buying-with-an-agent-or-privately（HTTP 403）；https:\/\/www.settled.govt.nz\/buying-a-home\/researching-the-property\/doing-your-homework\/（HTTP 403）；https:\/\/www.settled.govt.nz\/buying-a-home\/thinking-of-buying\/understanding-the-home-buying-journey\/（HTTP 403）",
+        "recheck #5839 [skip] 没有标注来源",
+        "recheck #5842 [skip] 来源都没抓到：https:\/\/www.nzta.govt.nz\/vehicles\/warrants-and-certificates\/warrant-of-fitness（抓回来的内容太短，可能被挡了）"
+    ]
+}
