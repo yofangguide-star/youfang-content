@@ -1,1 +1,1 @@
-{"id": "wk1220a", "ops": [{"do": "wxdraft", "list": 1}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-25"}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-26"}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-27"}]}
+{"id": "weekend1220-read1", "ops": [{"do": "wxdraft", "list": 1}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-25"}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-26"}, {"do": "efdata", "city": "christchurch", "show": 90, "day": "2026-12-27"}]}
