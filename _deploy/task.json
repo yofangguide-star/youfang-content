@@ -1,1 +1,1 @@
-{"id": "howto1220draft", "ops": [{"do": "wxdraft", "src": "howto-20261220.json", "keys": ["howto"]}, {"do": "wxdraft", "list": 1}]}
+{"id": "guide1220list", "ops": [{"do": "wxdraft", "list": 1}, {"do": "posts", "type": "yf_guide", "n": 300}]}
