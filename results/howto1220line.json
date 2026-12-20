@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "howto1220line",
+    "hash": "96c7d4fa",
+    "log": [
+        "probe \/road\/christchurch-to-queenstown\/：身份游客 | HTTP 200 | 长度82318 | 标题「基督城到皇后镇实时路况：封路、延误、绕行 - 有方」 | 这条路现在怎么样×1 | 这条线上×4 | 反方向×1 | 注意」级×0 | 每 15 分钟×4",
+        "probe \/road\/：身份游客 | HTTP 200 | 长度80976 | 标题「国道路况 - 有方」 | 常走的几条路×2 | 自己选两个地方×1 | yf-cardbtn×1 | 北岛×4 | 位置：×2 | 每 15 分钟×1",
+        "probe \/road\/?from=auckland&to=queenstown：身份游客 | HTTP 200 | 长度51423 | 标题「国道路况 - 有方」 | X-Robots-Tag:noindex, follow | 中间要坐渡轮×1 | 第一段×1"
+    ]
+}
