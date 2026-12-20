@@ -1,1 +1,1 @@
-{"id": "howto1220road", "ops": [{"do": "probe", "path": "/road/", "find": ["路况", "我要去", "封闭", "皇后镇", "奥克兰", "天气", "分享", "滑雪"]}, {"do": "health"}]}
+{"id": "howto1220line", "ops": [{"do": "probe", "path": "/road/christchurch-to-queenstown/", "find": ["这条路现在怎么样", "这条线上", "反方向", "注意」级", "每 15 分钟"]}, {"do": "probe", "path": "/road/", "find": ["常走的几条路", "自己选两个地方", "yf-cardbtn", "北岛", "位置：", "每 15 分钟"]}, {"do": "probe", "path": "/road/?from=auckland&to=queenstown", "find": ["中间要坐渡轮", "第一段"]}]}
