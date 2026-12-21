@@ -1,1 +1,1 @@
-{"id":"weekly-guide-20261221-list","ops":[{"do":"posts","type":"yf_guide","n":300}]}
+{"id":"weekly-guide-20261221-meta","ops":[{"do":"meta","id":6118,"get":["yf_guide_src","yf_guide_leads","yf_guide_key","yf_summary"]},{"do":"meta","id":6192,"get":["yf_guide_src","yf_guide_leads","yf_guide_key"]},{"do":"probe","path":"/?p=6118","show":"资料来源","shown":4},{"do":"probe","path":"/?p=6118","show":"guide-topic","shown":6},{"do":"probe","path":"/guide/","show":"签证","shown":10},{"do":"probe","path":"/?p=6118","show":"这件事要找人办","shown":3}]}
