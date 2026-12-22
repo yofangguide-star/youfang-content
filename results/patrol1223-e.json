@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "patrol1223-e",
+    "hash": "e3e3e94d",
+    "log": [
+        "unpub 6259：收回 1 篇",
+        "show #6269 [publish] 汉密尔顿Fairfield一摩托车单车事故致1人死亡 | 摘要：警方通报，汉密尔顿Fairfield的Marshall Street发生一起涉及摩托车的单车事故，一人在现场死亡，警方仍在调查。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/release\/fatal-crash-marshall-street-hamilton | 正文：新西兰警方（New Zealand Police）通报，汉密尔顿（Hamilton）发生一起单车事故，造成1人死亡。事件经过时间：通报发布前一晚，约晚上8点20分地点：汉密尔顿Fairfield区的Marshall Street情况：警方接报后赶到现场，事故涉及一辆摩托车，为单车事故结果：一人在现场被发现已经死亡警方调查警方的严重交通事故组（Serious Crash Unit）到现场做了勘查。警方表示，事故调查仍在进行中。通报没有提供死者的身份、年龄等信息，也没有说明事故原因。如果有人掌握与这起事故有关的情况，可以关注新西兰警方（New Zealand Police）的后续通报。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "probe \/?p=6269：身份游客 | HTTP 200 | 长度49998 | 标题「汉密尔顿Fairfield一摩托车单车事故致1人死亡 - 有方」 | 死亡×8 | 封闭×0",
+        "probe \/?p=6259：身份游客 | HTTP 404 | 长度40912 | 标题「未找到页面 – 有方」",
+        "probe \/news\/：身份游客 | HTTP 200 | 长度49219 | 标题「新闻政策 - 有方」 | 初步迹象显示有严重伤势×0 | 致1人死亡×1"
+    ]
+}
