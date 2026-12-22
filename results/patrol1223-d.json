@@ -1,0 +1,22 @@
+{
+    "ok": true,
+    "id": "patrol1223-d",
+    "hash": "00cf49cd",
+    "log": [
+        "inbox 收稿地址 news@yofangguide.com | 共 60 封",
+        "inbox 放回队列：Fatal crash, Marshall Street, Hamilton",
+        "inbox requeue 共 1 封",
+        "news 跑了一次（all），报告 1 行",
+        "  邮件“Fatal crash, Marshall Street, Hamilton”：已发布“汉密尔顿Fairfield一摩托车单车事故致1人死亡”",
+        "inbox 收稿地址 news@yofangguide.com | 共 60 封",
+        "  12-22 19:31 | New Zealand Police <noreply-web@police.govt.nz> | Police shocked and disheartened by some motorists during Operation Popup in Counties Manukau | done 已发布 #6268",
+        "  12-22 16:25 | New Zealand Police <noreply-web@police.govt.nz> | SH8 blocked, Lindis Pass | skip 不在范围",
+        "  12-22 15:07 | New Zealand Police <noreply-web@police.govt.nz> | Waikato Police concerned with dangerous antisocial dirt bike riding behaviours across the district | done 已发布 #6267",
+        "  12-22 15:01 | New Zealand Police <noreply-web@police.govt.nz> | Missing teenager located | skip 不在范围",
+        "latest #6269 12-23 07:21 汉密尔顿Fairfield一摩托车单车事故致1人死亡",
+        "latest #6268 12-22 19:35 南奥克兰警方假期路检：97名司机酒精超标",
+        "latest #6267 12-22 15:24 怀卡托警方关注越野摩托车危险骑行行为",
+        "latest #6266 12-22 14:19 汉密尔顿一名77岁女子遭入室袭击重伤，警方征集线索",
+        "latest #6265 12-22 13:51 警方通缉48岁男子，涉毒品和枪支案，称其在Rodney一带"
+    ]
+}
