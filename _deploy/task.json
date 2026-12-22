@@ -1,1 +1,1 @@
-{"id": "patrol1223-e", "ops": [{"do": "news", "unpub": [6259]}, {"do": "news", "show": 6269}, {"do": "probe", "path": "/?p=6269", "find": ["死亡", "封闭"]}, {"do": "probe", "path": "/?p=6259"}, {"do": "probe", "path": "/news/", "find": ["初步迹象显示有严重伤势", "致1人死亡"]}]}
+{"id": "patrol1223-f", "ops": [{"do": "news", "triage": "police"}, {"do": "selftest"}, {"do": "probe", "path": "/news/", "find": ["致1人死亡"]}]}
