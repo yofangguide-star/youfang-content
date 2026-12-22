@@ -1,1 +1,1 @@
-{"id": "patrol1223-c", "ops": [{"do": "inbox", "from": "police", "n": 10, "full": 1}, {"do": "news", "show": 6259}]}
+{"id": "patrol1223-d", "ops": [{"do": "inbox", "requeue": "Fatal crash, Marshall Street"}, {"do": "news", "mode": "all", "unlock": 1}, {"do": "inbox", "n": 4}, {"do": "news", "latest": 1}]}
