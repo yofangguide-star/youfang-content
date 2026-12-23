@@ -1,1 +1,1 @@
-{"id": "patrol1224-c", "ops": [{"do": "news", "show": 6276}, {"do": "news", "show": 6270}]}
+{"id": "patrol1224-d", "ops": [{"do": "news", "fix": [{"id": 6276, "find": "新西兰警方通报，Grafton 一带的北部高速公路（Northern Motorway）封闭，有一人危重受伤，警方已在附近安排分流，从 SH16 连接 SH1 的北行车流受影响。", "to": "新西兰警方通报，Grafton 一带的北部高速公路（Northern Motorway）上有一人危重受伤。"}]}, {"do": "news", "roadclean": [6276]}, {"do": "news", "show": 6276}, {"do": "probe", "path": "/?p=6276", "find": ["分流", "车流", "封闭"]}, {"do": "probe", "path": "/news/", "find": ["分流", "车流", "封闭"]}, {"do": "selftest"}]}
