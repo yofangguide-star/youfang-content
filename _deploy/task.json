@@ -1,1 +1,1 @@
-{"id": "patrol1225-c", "ops": [{"do": "news", "show": 6271}, {"do": "news", "show": 6274}, {"do": "probe", "path": "/news/", "find": ["伤者仍危重", "Dallington", "6271"]}, {"do": "probe", "path": "/", "find": ["伤者仍危重", "Dallington"]}]}
+{"id": "patrol1225-d", "ops": [{"do": "news", "unpub": [6271]}, {"do": "probe", "path": "/?p=6271", "find": ["危重"]}, {"do": "probe", "path": "/news/", "find": ["伤者仍危重", "受害男子身亡"]}]}
