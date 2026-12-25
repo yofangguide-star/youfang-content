@@ -1,1 +1,1 @@
-{"id":"sec0","ops":[{"do":"probe","path":"/","find":["x"]}]}
+{"id":"sec1","ops":[{"do":"secscan","days":30}]}
