@@ -1,1 +1,1 @@
-{"id":"sec2","ops":[{"do":"scriptpeek","ids":[4985,5030,5121,5127,4987]}]}
+{"id": "patrol1226-a", "ops": [{"do": "selftest"}, {"do": "health", "warm": 1}, {"do": "log", "name": "yf_news_log", "n": 40}, {"do": "news", "latest": 1}, {"do": "partner", "n": 5}, {"do": "stuck"}, {"do": "log", "kind": "review", "n": 20}, {"do": "hits", "from": "2026-12-07"}]}
