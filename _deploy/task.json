@@ -1,1 +1,1 @@
-{"id":"sec2a","ops":[{"do":"probe","path":"/","find":["x"]}]}
+{"id":"sec2","ops":[{"do":"scriptpeek","ids":[4985,5030,5121,5127,4987]}]}
