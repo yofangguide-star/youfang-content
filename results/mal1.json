@@ -1,0 +1,10 @@
+{
+    "ok": true,
+    "id": "mal1",
+    "hash": "48385d99",
+    "log": [
+        "probe \/：身份游客 | HTTP 200 | 长度67344 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | casino×0 | viagra×0 | slot×0 | gacor×0 | togel×0 | <script src=\"http×0 | eval(×0 | display:none×1",
+        "probe \/merchants\/：身份游客 | HTTP 200 | 长度62186 | 标题「商家 - 有方」 | casino×0 | slot×0 | gacor×0 | togel×0 | eval(×0",
+        "probe \/wp-login.php：身份游客 | HTTP 200 | 长度14101 | 标题「登录 ‹ 有方 — WordPress」 | x×34"
+    ]
+}
