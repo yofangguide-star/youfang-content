@@ -1,1 +1,1 @@
-{"id":"list-0101-b","ops":[{"do":"wxdraft","list":1}]}
+{"id":"merge-fri-0101-a","ops":[{"do":"wxdraft","items":[{"src":"stock1.json","key":"guide3"},{"src":"weekend-20270101.json","key":"weekend"}]},{"do":"wxdraft","list":1}]}
