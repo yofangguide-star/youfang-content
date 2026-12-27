@@ -1,1 +1,1 @@
-{"id":"merge-tue-0101-a","ops":[{"do":"wxdraft","items":[{"src":"issue-20261227.json","key":"news"},{"src":"howto-20261227.json","key":"howto"}]},{"do":"wxdraft","list":1}]}
+{"id":"list-0101-b","ops":[{"do":"wxdraft","list":1}]}
