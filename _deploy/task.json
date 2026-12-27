@@ -1,1 +1,1 @@
-{"id":"weekend-0101-a","ops":[{"do":"wxdraft","list":1},{"do":"efdata","city":"christchurch","show":80,"day":"2027-01-01"},{"do":"efdata","city":"christchurch","show":80,"day":"2027-01-02"},{"do":"efdata","city":"christchurch","show":80,"day":"2027-01-03"}]}
+{"id":"merge-tue-0101-a","ops":[{"do":"wxdraft","items":[{"src":"issue-20261227.json","key":"news"},{"src":"howto-20261227.json","key":"howto"}]},{"do":"wxdraft","list":1}]}
