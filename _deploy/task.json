@@ -1,1 +1,1 @@
-{"id": "guides-list-1228b", "ops": [{"do": "posts", "type": "yf_guide", "n": 300}]}
+{"id": "guide1228-topics", "ops": [{"do": "probe", "path": "/guide/", "find": ["guide-topic"]}]}
