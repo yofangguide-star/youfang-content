@@ -1,1 +1,1 @@
-{"id": "patrol1229-c", "ops": [{"do": "news", "show": 6295}, {"do": "news", "show": 6292}, {"do": "news", "show": 6283}, {"do": "news", "ls": 1}, {"do": "inbox", "from": "police", "n": 1, "full": 1}, {"do": "probe", "path": "/?p=6295", "find": ["noindex", "封闭", "STV"]}]}
+{"id": "patrol1229-d", "ops": [{"do": "inbox", "from": "blogtrottr", "n": 3}, {"do": "inbox", "from": "comcom", "n": 2}, {"do": "metwarn"}, {"do": "probe", "path": "/submit/", "find": ["会员"]}, {"do": "weekly"}]}
