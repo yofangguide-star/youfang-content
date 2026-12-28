@@ -1,1 +1,1 @@
-{"id": "guide1228-topics2", "ops": [{"do": "probe", "path": "/guide/", "find": ["孩子上学 <span>", "福利补贴 <span>", "社会福利 <span>", "福利与补贴 <span>", "工作与雇佣 <span>", "打工与雇佣 <span>", "工作 <span>", "节假日 <span>", "税务 <span>", "报税与税务 <span>", "签证与证件 <span>", "看病与健康 <span>", "刚到新西兰 <span>", "车与驾照 <span>", "租房与住房 <span>", "买房 <span>", "开公司与自雇 <span>", "生活 <span>", "yf-gtab"]}]}
+{"id": "guide1228-topics3", "ops": [{"do": "probe", "path": "/guide/", "show": "全部", "shown": 1}]}
