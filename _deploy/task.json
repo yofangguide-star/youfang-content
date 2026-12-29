@@ -1,1 +1,1 @@
-{"id": "patrol1230-c", "ops": [{"do": "hits", "from": "2026-12-28", "src": 3}, {"do": "probe", "path": "/submit/", "find": ["会员"]}, {"do": "probe", "path": "/?p=6295", "find": ["noindex"]}, {"do": "probe", "path": "/", "find": ["noindex", "yf_click"]}]}
+{"id": "patrol1230-d", "ops": [{"do": "hits", "from": "2026-12-30", "src": 1}, {"do": "selftest"}]}
