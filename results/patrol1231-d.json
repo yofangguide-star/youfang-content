@@ -1,0 +1,21 @@
+{
+    "ok": true,
+    "id": "patrol1231-d",
+    "hash": "032cde24",
+    "log": [
+        "unpub 6295：收回 1 篇",
+        "news 改措辞 #6299「如果你有家人朋友住在这一带，或者需要经过 Morrinsville 和 Tahuna 之间的路段，出发前请留意这一提醒。」→「」 1 处",
+        "show #6299 [publish] Morrinsville-Tahuna Road 严重车祸，有人重伤 | 摘要：警方通报，Morrinsville-Tahuna Road 在晚上8点前不久发生严重车祸，至少两辆车相撞，有人重伤。 | 影响： | 来源 https:\/\/www.police.govt.nz\/news\/updates\/87613 | 正文：新西兰警方（New Zealand Police）发布通报，Morrinsville-Tahuna Road 发生一起严重车祸，现场有人重伤。事故情况紧急服务部门在晚上8点前不久接到报告。事故至少涉及两辆车。地点在 Morrinsville-Tahuna Road，大约位于与 Paeroa-Tahuna Road 交叉路口以南1公里处。警方通报说，事故中有人重伤。目前通报的内容有限警方通报没有说明伤者人数、伤势的具体情况，也没有说明事故原因。完整通报可以在警方官网 police.govt.nz 或 NZ Police 手机应用上查看。警方通报发布时现场一带道路封闭，之后是否恢复通行以国道路况或警方最新通知为准。本文根据New Zealand Police发布的信息整理为中文，仅供参考，一切以官方原文为准。",
+        "latest #6301 12-31 07:03 里弗斯代尔海滩四轮摩托翻车事故，骑手不幸离世",
+        "latest #6300 12-31 06:03 Orari 圣诞次日正面相撞事故，一名男子不治身亡",
+        "latest #6299 12-30 20:48 Morrinsville-Tahuna Road 严重车祸，有人重伤",
+        "latest #6298 12-30 09:42 气象局恶劣天气关注（黄色）：大风，惠灵顿一带",
+        "latest #6294 12-27 19:05 Warkworth 枪击致死事件后两人被拘押，预计明日在北岸法院出庭",
+        "probe \/news\/：身份游客 | HTTP 200 | 长度49051 | 标题「新闻政策 - 有方」 | 4 人重伤×0 | 不治身亡×1",
+        "probe \/：身份游客 | HTTP 200 | 长度66880 | 标题「有方｜新西兰华人生活信息 – 总能帮上忙」 | app.js×1 | 4 人重伤×0",
+        "probe \/wp-content\/themes\/youfang-theme\/assets\/app.js：身份游客 | HTTP 200 | 长度50589 | 标题「」 | h=0×1 | 没动×1 | sent0×3",
+        "  2026-12-31 浏览 42 | 访客 42",
+        "hits 合计（2026-12-31 起）浏览 42 | 访客 42",
+        "hits 分类 2026-12-31（共 58）：爬虫｜英文｜road 12 ; Windows｜中文｜road 10 ; Linux｜没带语言｜road 7 ; Windows｜中文｜其他页 4 ; Linux｜没带语言｜news 3 ; Windows｜中文｜jobs 2 ; Windows｜英文｜news 2 ; 爬虫｜英文｜go 2 ; Linux｜没带语言｜submit 2 ; Windows｜中文｜merchants 2 ; Linux｜没带语言｜jobs 1 ; Linux｜英文｜首页 1 ; Linux｜没带语言｜merchants 1 ; Windows｜英文｜其他页 1 ; Mac｜中文｜其他页 1 ; 爬虫｜中文｜首页 1 ; Windows｜中文｜go 1 ; Windows｜英文｜merchants 1 ; Linux｜没带语言｜claim 1 ; Linux｜没带语言｜guide 1 ; Linux｜没带语言｜news-type 1 ; 爬虫｜英文｜首页 1"
+    ]
+}
