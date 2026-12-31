@@ -1,1 +1,1 @@
-{"id": "patrol0101-e", "ops": [{"do": "hits", "from": "2027-01-01", "src": 1}, {"do": "probe", "path": "/road/", "find": ["app.js?ver="]}, {"do": "probe", "path": "/road/christchurch-to-queenstown/", "find": ["app.js?ver=", "noindex", "canonical"]}]}
+{"id": "patrol0101-f", "ops": [{"do": "selftest"}, {"do": "hits", "from": "2027-01-01", "src": 1}, {"do": "probe", "path": "/road/", "find": ["国道路况"]}, {"do": "probe", "path": "/", "find": ["有方"]}]}
