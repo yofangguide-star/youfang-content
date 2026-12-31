@@ -1,0 +1,12 @@
+{
+    "ok": true,
+    "id": "patrol0101-e",
+    "hash": "10334eb3",
+    "log": [
+        "  2027-01-01 浏览 339 | 访客 337",
+        "hits 合计（2027-01-01 起）浏览 339 | 访客 337",
+        "hits 分类 2027-01-01（共 416）：Windows｜中文｜road 300 ; 没动过·Linux｜没带语言｜road 25 ; 没动过·Windows｜英文｜road 21 ; Windows｜中文｜news 8 ; 滚轮·Windows｜中文｜road 8 ; Windows｜中文｜claim 6 ; Windows｜中文｜jobs 4 ; 没动过·Windows｜中文｜其他页 4 ; Windows｜中文｜guide 3 ; Windows｜没带语言｜manage 3 ; 爬虫｜英文｜road 3 ; 没动过·程序｜没带语言｜news 3 ; 没动过·Windows｜中文｜road 3 ; 没动过·Windows｜英文｜首页 3 ; 没动过·Windows｜没带语言｜merchant 2 ; 没动过·iPhone｜英文｜首页 2 ; 没动过·Windows｜中文｜news 2 ; 没动过·Windows｜英文｜jobs 1 ; 没动过·Linux｜没带语言｜merchants 1 ; 没动过·Windows｜没带语言｜submit 1 ; 没动过·Windows｜英文｜news-type 1 ; 没动过·Linux｜没带语言｜claim 1 ; 没动过·Linux｜英文｜其他页 1 ; 没动过·Linux｜没带语言｜guide 1 ; 没动过·Windows｜英文｜merchants 1",
+        "probe \/road\/：身份游客 | HTTP 200 | 长度80404 | 标题「国道路况 - 有方」 | app.js?ver=×1",
+        "probe \/road\/christchurch-to-queenstown\/：身份游客 | HTTP 200 | 长度82328 | 标题「基督城到皇后镇实时路况：封路、延误、绕行 - 有方」 | app.js?ver=×1 | noindex×0 | canonical×1"
+    ]
+}
