@@ -1,0 +1,11 @@
+{
+    "ok": true,
+    "id": "patrol0102-d",
+    "hash": "b5bbf879",
+    "log": [
+        "probe \/wp-content\/themes\/youfang-theme\/assets\/app.js：身份游客 | HTTP 200 | 长度50589 | 标题「」 | wheeled = true×0 | scrolled = true×0",
+        "  2027-01-02 浏览 126 | 访客 126",
+        "hits 合计（2027-01-02 起）浏览 126 | 访客 126",
+        "hits 分类 2027-01-02（共 186）：滚轮·Windows｜中文｜road 69 ; 无边框·滚轮·Windows｜中文｜road 47 ; 无边框·没动过·Linux｜没带语言｜road 34 ; 没动过·Windows｜英文｜road 7 ; 无边框·只滚动·爬虫｜英文｜road 5 ; 没动过·Windows｜中文｜其他页 2 ; 没动过·Windows｜中文｜road 2 ; 无边框·滚轮·Windows｜中文｜首页 2 ; 没动过·Windows｜英文｜首页 2 ; 无边框·只滚动·爬虫｜英文｜merchants 2 ; 滚轮·Windows｜中文｜go 2 ; 无边框·只滚动·爬虫｜英文｜news 2 ; 无边框·滚轮·Windows｜中文｜guide-topic 1 ; 无边框·没动过·Windows｜英文｜road 1 ; 滚轮·Windows｜中文｜news 1 ; 无边框·滚轮·Windows｜中文｜free 1 ; 爬虫｜英文｜merchants 1 ; 无边框·没动过·爬虫｜英文｜road 1 ; 无边框·滚轮·Windows｜中文｜news 1 ; 没动过·Windows｜中文｜category 1 ; 无边框·滚轮·Windows｜中文｜merchants 1 ; 滚轮·Windows｜中文｜guide 1"
+    ]
+}
