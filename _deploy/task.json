@@ -1,1 +1,1 @@
-{"id": "patrol0102-d", "ops": [{"do": "probe", "path": "/wp-content/themes/youfang-theme/assets/app.js", "find": ["wheeled = true", "scrolled = true"]}, {"do": "hits", "from": "2027-01-02", "src": 1}]}
+{"id": "patrol0102-e", "ops": [{"do": "probe", "path": "/wp-content/themes/youfang-theme/assets/app.js?ver=p0102e", "find": ["wheeled = true", "scrolled = true"]}, {"do": "log", "name": "yf_poll_lastact", "n": 5}, {"do": "hits", "from": "2027-01-02", "src": 1}]}
