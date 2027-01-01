@@ -1,1 +1,1 @@
-{"id": "patrol0102-c", "ops": [{"do": "selftest"}, {"do": "hits", "from": "2027-01-01", "src": 1}, {"do": "probe", "path": "/road/", "find": ["国道路况", "app.js?ver="]}, {"do": "probe", "path": "/", "find": ["有方", "app.js?ver="]}, {"do": "probe", "path": "/wp-content/themes/youfang-theme/assets/app.js", "find": ["wheeled = true", "只滚轮"]}]}
+{"id": "patrol0102-d", "ops": [{"do": "probe", "path": "/wp-content/themes/youfang-theme/assets/app.js", "find": ["wheeled = true", "scrolled = true"]}, {"do": "hits", "from": "2027-01-02", "src": 1}]}
